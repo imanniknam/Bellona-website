@@ -212,40 +212,6 @@ const raw: More = {
     ],
   },
 
-  prowem: {
-    fa: [
-      {
-        q: "اپلیکیشن Prowem چطور ساخته شد؟",
-        a: "داده‌ی مسابقات، تیم‌ها، بازیکن‌ها و مکان‌ها نباید میان iOS، اندروید و پلتفرم رویداد ناهماهنگ شود و نتیجه باید حین بازی به‌روز باشد. نتیجه‌ی زنده‌ی بازی‌ها، برنامه‌ی مسابقات، جدول رده‌بندی و گلزنان، مدیریت تیم و بازیکن با معماری ماژولار Flutter و هماهنگ‌سازی داده با REST API ساختیم.",
-      },
-      {
-        q: "چرا Flutter؟",
-        a: "Flutter و زبان Dart این امکان را می‌دهند که با یک پایه‌ی کد هم اپ iOS ساخت و هم اندروید. REST API و بک‌اند PHP داده را میان اپ موبایل و پلتفرم رویداد هماهنگ نگه می‌دارند.",
-      },
-      {
-        q: "اپلیکیشن موبایل می‌خواهم؛ چه کنم؟",
-        a: "بررسی رایگان را رزرو کنید؛ محصول و مخاطبتان را بررسی می‌کنیم و قیمت قطعی و مکتوب می‌دهیم.",
-        details: askFa("/services/full-stack-development", "نرم‌افزار و محصول"),
-        // TODO(owner): a measurable result, store links for the app and a client quote.
-      },
-    ],
-    en: [
-      {
-        q: "How was the Prowem app built?",
-        a: "Tournaments, teams, players and venues had to stay in sync between iOS, Android and the event platform, with scores updating while the match is still on. We built live match updates, schedules, standings and top scorers, team and player administration on a modular Flutter architecture and REST API sync.",
-      },
-      {
-        q: "Why Flutter?",
-        a: "Flutter and the Dart language let one codebase build both iOS and Android. A REST API and a PHP back end keep data in sync between the mobile app and the event platform.",
-      },
-      {
-        q: "I want a mobile app; what do I do?",
-        a: "Book the free audit; we read your product and audience and give you a fixed quote in writing.",
-        details: askEn("/services/full-stack-development", "Full-stack and product development"),
-        // TODO(owner): a measurable result, store links for the app and a client quote.
-      },
-    ],
-  },
 };
 
 // Names the project, so the closing sentence is not the same word for word on a dozen case studies.

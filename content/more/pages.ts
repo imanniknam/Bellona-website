@@ -104,7 +104,7 @@ const base: More = {
       },
       {
         q: "محصول یا پلتفرم می‌سازید، نه فقط سایت؟",
-        a: "بله. وب‌اپ، پلتفرم، فروشگاه اینترنتی، نسخه‌ی اولیه (MVP) و اپلیکیشن موبایل را به‌صورت پروژه‌ای می‌سازیم. کدچی، کنجد و Prowem همین‌طور شروع شدند؛ قیمت قطعی و زمان‌بندی پس از بررسی رایگان مکتوب می‌شود.",
+        a: "بله. وب‌اپ، پلتفرم، فروشگاه اینترنتی، نسخه‌ی اولیه (MVP) و اپلیکیشن موبایل را به‌صورت پروژه‌ای می‌سازیم. کدچی و کنجد همین‌طور شروع شدند؛ قیمت قطعی و زمان‌بندی پس از بررسی رایگان مکتوب می‌شود.",
         details: [{ kind: "links", items: [{ label: "نرم‌افزار و محصول", href: "/services/full-stack-development" }] }],
       },
       {
@@ -148,7 +148,7 @@ const base: More = {
       },
       {
         q: "Do you build products and platforms, not just websites?",
-        a: "Yes. We build web apps, platforms, online stores, MVPs and mobile apps as projects. Codechee, Konjed and Prowem started this way, and the fixed price and timeline are written down after the free audit.",
+        a: "Yes. We build web apps, platforms, online stores, MVPs and mobile apps as projects. Codechee and Konjed started this way, and the fixed price and timeline are written down after the free audit.",
         details: [{ kind: "links", items: [{ label: "Full-stack and product development", href: "/services/full-stack-development" }] }],
       },
       {

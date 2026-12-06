@@ -302,8 +302,8 @@ export const more: More = {
       },
       {
         q: "اپلیکیشن موبایل با Flutter برای iOS و اندروید می‌سازید؟",
-        a: "بله. پلتفرم ورزشی Prowem اپلیکیشنی چندسکویی برای مدیریت ورزش و نتایج زنده است که با Flutter و Dart ساخته شده و با REST API به پلتفرم رویداد وصل است. با یک پایه‌ی کد، هم iOS پوشش داده می‌شود و هم اندروید.",
-        details: [{ kind: "links", items: [{ label: "پلتفرم ورزشی Prowem", href: "/work/prowem" }] }],
+        a: "بله. با Flutter و Dart یک پایه‌ی کد می‌نویسیم که هم iOS را پوشش می‌دهد و هم اندروید، و با REST API به سرور و ابزارهای دیگر وصل می‌شود.",
+        details: [],
       },
       {
         q: "داشبورد و ابزار داخلی به چه کاری می‌آید؟",
@@ -312,7 +312,7 @@ export const more: More = {
       },
       {
         q: "اتصال به ابزارهای دیگر با API چطور انجام می‌شود؟",
-        a: "برای وصل کردن محصول به ابزارهای دیگر، API و وب‌هوک می‌نویسیم تا داده بی‌کپی‌وچسباندن جابه‌جا شود. در اپلیکیشن Prowem، REST API داده‌ی اپ موبایل و پلتفرم رویداد را هماهنگ نگه می‌دارد؛ در سیستم املاک هم گردش‌کارها ابزارها را به هم وصل می‌کنند.",
+        a: "برای وصل کردن محصول به ابزارهای دیگر، API و وب‌هوک می‌نویسیم تا داده بی‌کپی‌وچسباندن جابه‌جا شود. در سیستم املاک، گردش‌کارها ابزارها را به هم وصل می‌کنند.",
         details: [{ kind: "links", items: [{ label: "سیستم هوشمند فروش املاک", href: "/work/ai-real-estate-os" }] }],
       },
       {
@@ -351,8 +351,8 @@ export const more: More = {
       },
       {
         q: "Do you build Flutter mobile apps for iOS and Android?",
-        a: "Yes. The Prowem sports platform is a cross-platform sports management and live-score app built with Flutter and Dart, connected to the event platform through a REST API. One codebase covers both iOS and Android.",
-        details: [{ kind: "links", items: [{ label: "Prowem sports platform", href: "/work/prowem" }] }],
+        a: "Yes. With Flutter and Dart we write one codebase that covers both iOS and Android, connected to your server and other tools through a REST API.",
+        details: [],
       },
       {
         q: "What are dashboards and internal tools for?",
@@ -361,7 +361,7 @@ export const more: More = {
       },
       {
         q: "How do APIs and integrations with other tools work?",
-        a: "To connect a product to other tools we write APIs and webhooks so data moves without copy and paste. In the Prowem app a REST API keeps the mobile apps and the event platform in sync; in the real-estate system, workflows connect the tools to each other.",
+        a: "To connect a product to other tools we write APIs and webhooks so data moves without copy and paste. In the real-estate system, workflows connect the tools to each other.",
         details: [{ kind: "links", items: [{ label: "AI Real Estate Operating System", href: "/work/ai-real-estate-os" }] }],
       },
       {

@@ -174,56 +174,6 @@ export const extra: Extra = {
     ],
   },
 
-  // ======================================================================================= prowem
-  prowem: {
-    fa: [
-      {
-        q: "اپلیکیشن Prowem برای کاربر چه دارد؟",
-        a: "نتیجه‌ی زنده‌ی بازی‌ها، برنامه‌ی مسابقات، جدول رده‌بندی و فهرست گلزنان در دو صفحه‌ی گوشی نمایش داده می‌شود. همین داده در دسترس مسئولان مسابقه هم هست تا تیم‌ها و بازیکن‌ها را مدیریت کنند.",
-        details: [
-          p("کاربر می‌خواهد وسط بازی ببیند نتیجه چند است؛ پس به‌روزرسانی زنده مهم‌ترین امکان اپ است. مسئول مسابقه هم در همان اپ تیم و بازیکن را مدیریت می‌کند و برای همین معماری برنامه ماژولار نوشته شده است."),
-        ],
-      },
-      {
-        q: "چه تصمیم‌هایی iOS، اندروید و پلتفرم رویداد را هماهنگ نگه داشت؟",
-        a: "یک پایه‌ی کد Flutter هر دو سیستم‌عامل را می‌سازد و یک REST API داده را میان اپ موبایل و پلتفرم رویداد هماهنگ می‌کند. نتیجه این است که هر تغییر یک بار انجام می‌شود و روی هر دو سیستم‌عامل یکسان است.",
-        details: [
-          p("مسابقات، تیم‌ها، بازیکن‌ها و مکان‌ها باید همیشه با هم هماهنگ باشند و نتیجه‌ها همان لحظه‌ی بازی به‌روز شوند. با یک منبع داده و یک پایه‌ی کد، احتمال اینکه iOS چیزی متفاوت با اندروید نشان دهد کم می‌شود."),
-        ],
-      },
-      {
-        q: "Prowem چه مشکلی را حل می‌کند؟",
-        a: "برگزارکننده‌ی مسابقه هم‌زمان با چند کار درگیر است: ثبت تیم‌ها، تعیین برنامه، اعلام نتیجه و خبررسانی به تماشاگران. اپ همه‌ی این‌ها را از یک جا اداره می‌کند و نتیجه را همان لحظه به کاربر می‌رساند.",
-        details: [
-          p("اگر محصولتان باید داده‌ی زنده را به اپ موبایل و سایت برساند، همین الگو، یعنی یک API مشترک و یک پایه‌ی کد برای هر دو سیستم‌عامل، هزینه و خطا را کم می‌کند."),
-        ],
-      },
-    ],
-    en: [
-      {
-        q: "What does the Prowem app offer a user?",
-        a: "Live match results, schedules, standings and a top-scorers list appear on two phone screens. The same data is available to organizers so they can manage teams and players.",
-        details: [
-          p("A fan wants to know the score while the match is still on, so live updating is the most important feature. Organizers manage teams and players in the same app, which is why the app is built on a modular architecture."),
-        ],
-      },
-      {
-        q: "Which decisions kept iOS, Android and the event platform in sync?",
-        a: "One Flutter codebase builds both operating systems and a REST API syncs data between the mobile app and the event platform. Each change is made once and behaves the same on both platforms.",
-        details: [
-          p("Tournaments, teams, players and venues must always agree, and results must update while a match is on. With one source of data and one codebase, the chance of iOS showing something different from Android shrinks."),
-        ],
-      },
-      {
-        q: "What problem does Prowem solve?",
-        a: "A tournament organizer deals with several things at once: registering teams, setting the schedule, announcing results and keeping spectators informed. The app runs these from one place and delivers results to users the moment they happen.",
-        details: [
-          p("If your product also needs to deliver live data to a mobile app and a website, the same pattern, a shared API and a single codebase for both operating systems, lowers both cost and errors."),
-        ],
-      },
-    ],
-  },
-
   // ======================================================================================= mojasame-saidi
   "mojasame-saidi": {
     fa: [

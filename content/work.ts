@@ -249,48 +249,6 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "prowem",
-    status: "published",
-    type: "mobile-app",
-    pillars: ["product"],
-    tone: "orange",
-    // prowem.com only shows "Coming soon"; a cube illustration until app screenshots arrive (TODO-OWNER).
-    model: "code",
-    url: "https://prowem.com",
-    cover: "/work/prowem/cover-art.jpg",
-    gallery: [desktop("/work/prowem/cover.jpg")],
-    stack: ["Flutter", "Dart", "REST API", "PHP", "iOS", "Android"],
-    en: {
-      title: "Prowem Sports Platform",
-      client: "Prowem",
-      sector: "Sports · Mobile app",
-      summary: "A cross-platform sports management and live-score app for tournaments, teams, venues and event publishing.",
-      challenge:
-        "Tournaments, teams, players and venues had to stay in sync between iOS, Android and the event platform, with scores updating while the match is still on.",
-      built: [
-        "Live match updates, schedules, standings and top scorers",
-        "Team and player administration on a modular Flutter architecture",
-        "REST API sync between the mobile apps and the event platform",
-        "One codebase for iOS and Android",
-      ],
-      results: [], // TODO(owner): a measurable result and a client quote for this project (SEO-GUIDELINE D10)
-    },
-    fa: {
-      title: "پلتفرم ورزشی Prowem",
-      client: "Prowem",
-      sector: "ورزش · اپلیکیشن موبایل",
-      summary: "اپلیکیشن چندسکویی برای مدیریت ورزش و نتایج زنده‌ی مسابقات، تیم‌ها، بازیکنان، مکان‌های ورزشی و انتشار رویدادها.",
-      challenge: "مسابقات، تیم‌ها، بازیکن‌ها و مکان‌ها باید میان iOS، اندروید و پلتفرم رویداد هماهنگ بمانند و نتیجه‌ها همان لحظه‌ی بازی به‌روز شوند.",
-      built: [
-        "نتیجه‌ی زنده‌ی بازی‌ها، برنامه‌ی مسابقات، جدول رده‌بندی و گلزنان",
-        "مدیریت تیم و بازیکن با معماری ماژولار Flutter",
-        "هماهنگ‌سازی داده با REST API میان اپ موبایل و پلتفرم رویداد",
-        "یک پایه‌ی کد برای iOS و اندروید",
-      ],
-      results: [], // TODO(owner): a measurable result and a client quote for this project (SEO-GUIDELINE D10)
-    },
-  },
-  {
     slug: "mojasame-saidi",
     status: "published",
     type: "website",

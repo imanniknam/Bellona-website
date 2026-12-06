@@ -268,7 +268,7 @@ export const en: Dict = {
     ],
     custom: {
       title: "Building a product?",
-      text: "Web apps, platforms, online stores, MVPs and mobile apps, scoped as a project. Codechee, Konjed and Prowem started this way.",
+      text: "Web apps, platforms, online stores, MVPs and mobile apps, scoped as a project. Codechee and Konjed started this way.",
       cta: "Full-stack & product",
     },
     promises: {

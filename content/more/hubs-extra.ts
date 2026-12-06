@@ -134,7 +134,7 @@ export const pageExtra: Extra = {
       {
         q: "ساخت نرم‌افزار و محصول در بلونا چه چیزهایی را در بر می‌گیرد؟",
         a: "وب‌اپ، داشبورد و ابزار داخلی، از پایگاه داده تا رابط کاربری، از نسخه‌ی اولیه (MVP) تا عرضه؛ همراه با API و اتصال‌هایی که محصول را به بقیه‌ی سیستم‌هایتان وصل می‌کنند.",
-        details: [p("کدچی و کنجد دو پلتفرم آموزشی‌اند که به‌صورت پروژه‌ای ساخته شدند و Prowem یک اپلیکیشن موبایل است."), links(["نرم‌افزار و محصول", "/services/full-stack-development"], ["نمونه: کدچی", "/work/codechee"])],
+        details: [p("کدچی و کنجد دو پلتفرم آموزشی‌اند که به‌صورت پروژه‌ای ساخته شدند."), links(["نرم‌افزار و محصول", "/services/full-stack-development"], ["نمونه: کدچی", "/work/codechee"])],
       },
       {
         q: "اتوماسیون هوش مصنوعی در بلونا چه چیزهایی را در بر می‌گیرد؟",
@@ -161,7 +161,7 @@ export const pageExtra: Extra = {
       {
         q: "What does full-stack and product development at Bellona include?",
         a: "Web apps, dashboards and internal tools, from the database to the interface, from MVP to launch. Alongside come the APIs and integrations that connect the product to your other systems.",
-        details: [p("Codechee and Konjed are two learning platforms built as projects, and Prowem is a mobile app."), links(["Full-stack development", "/services/full-stack-development"], ["Example: Codechee", "/work/codechee"])],
+        details: [p("Codechee and Konjed are two learning platforms built as projects."), links(["Full-stack development", "/services/full-stack-development"], ["Example: Codechee", "/work/codechee"])],
       },
       {
         q: "What does AI automation at Bellona include?",

@@ -43,9 +43,6 @@ export const workAlt: Record<string, { gallery: L[] }> = {
       l("Nira Perfume home page on a phone", "صفحه‌ی اصلی عطر نیرا روی موبایل"),
     ],
   },
-  prowem: {
-    gallery: [l("Illustration of the Prowem sports app: live match scores and standings on two phone screens", "تصویرسازی اپلیکیشن ورزشی Prowem: نتیجه‌ی زنده‌ی بازی‌ها و جدول رده‌بندی روی دو صفحه‌ی موبایل")],
-  },
   "mojasame-saidi": {
     gallery: [l("Illustration of the Mojasame Saidi store: handmade sculpture and decor with the phone storefront", "تصویرسازی فروشگاه مجسمه سعیدی: مجسمه و دکور دست‌ساز در کنار ویترین موبایل")],
   },

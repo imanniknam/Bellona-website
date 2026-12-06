@@ -72,22 +72,6 @@ export const care: Care = {
       },
     ],
   },
-  prowem: {
-    fa: [
-      {
-        q: "در Prowem بیش از همه روی چه چیزی وسواس داشتیم؟",
-        a: "هماهنگ ماندن داده میان اپ iOS، اپ اندروید و پلتفرم رویداد. کاربر باید وسط بازی همان نتیجه‌ای را ببیند که مسئول مسابقه ثبت کرده است.",
-        details: [steps(["یک پایه‌ی کد Flutter برای هر دو سیستم‌عامل", "REST API میان اپ و پلتفرم رویداد", "معماری ماژولار برای مدیریت تیم و بازیکن"])],
-      },
-    ],
-    en: [
-      {
-        q: "What took the most care on Prowem?",
-        a: "Keeping data in sync between the iOS app, the Android app and the event platform. A fan has to see mid-match the same result the organizer recorded.",
-        details: [steps(["One Flutter codebase for both operating systems", "A REST API between the app and the event platform", "A modular architecture for team and player management"])],
-      },
-    ],
-  },
   "mojasame-saidi": {
     fa: [
       {

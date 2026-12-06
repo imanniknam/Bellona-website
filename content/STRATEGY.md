@@ -37,7 +37,7 @@ A visitor should get three answers in five seconds: **what** (a website that sel
 1. **Iranian SME owner (primary).** Has a shop, school, clinic or service business, often with an old template site and Instagram DMs as the "CRM". Wants more customers and less chasing. Fears paying and getting a pretty site that sells nothing, or an agency that disappears after launch.
    - Hook: the free audit, a fixed quote and "you own everything".
 2. **Startup or edtech founder.** Needs a product or MVP, not just a site. Cares about engineering quality and speed.
-   - Hook: "Building a product?", Codechee, Konjed and Prowem, and Sharif engineers.
+   - Hook: "Building a product?", Codechee and Konjed, and Sharif engineers.
 3. **International or diaspora business** (EU, Gulf, Persian-speaking owners abroad). Wants good engineering at a sensible cost, and often needs both English and Persian.
    - Hook: the AI real-estate system for kharazie.at, EN/FA, remote work.
 

@@ -28,6 +28,10 @@ const nextConfig: NextConfig = {
         { source: `/fa/industries/${oldSlug}`, destination: id, permanent: true },
         { source: `/en/industries/${oldSlug}`, destination: `/en${id}`, permanent: true },
       ]),
+      // Prowem was taken out of the portfolio (owner request, 2026-12-06): its case study goes to the work page.
+      { source: "/work/prowem", destination: "/work", permanent: true },
+      { source: "/fa/work/prowem", destination: "/work", permanent: true },
+      { source: "/en/work/prowem", destination: "/en/work", permanent: true },
       // Persian moved from /fa to the root (2026-10-26): every other old /fa URL maps to the same path without it.
       { source: "/fa", destination: "/", permanent: true },
       { source: "/fa/", destination: "/", permanent: true },
