@@ -29,7 +29,7 @@ const SATELLITES: { x: string; y: string; size: string; v: Vox[] }[] = [
  */
 export function Hero({ d }: { d: Dict }) {
   const { hero, locale } = d;
-  const shipped = projects.filter((p) => p.status === "published").length;
+  const shipped = projects.filter((p) => p.status === "published" && !p.inDevelopment).length;
   return (
     <section aria-labelledby="hero-title" className="relative overflow-hidden">
       {/* Desktop: one floor behind the whole hero, fading out under the text (globals.css, .hero-floor). */}
