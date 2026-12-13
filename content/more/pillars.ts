@@ -18,7 +18,7 @@ const complexEn = fmt.weeks(facts.timelines.complexAgentWeeks, "en");
 const complexFa = fmt.weeks(facts.timelines.complexAgentWeeks, "fa");
 const nEn = (v: number) => fmt.n(v, "en");
 const nFa = (v: number) => fmt.n(v, "fa");
-const shipped = projects.filter((p) => p.status === "published").length;
+const shipped = projects.filter((p) => p.status === "published" && !p.inDevelopment).length;
 
 export const more: More = {
   // ======================================================================================= website design (D1)

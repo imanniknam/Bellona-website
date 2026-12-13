@@ -20,7 +20,7 @@ export const pageExtra: Extra = {
     fa: [
       {
         q: "طراحی سایت آموزشی: چه ساخته‌ایم؟",
-        a: "دو پروژه در حوزه‌ی آموزش داریم: کدچی و کنجد. چالش همیشگی این حوزه این است که یادگیری جذاب باشد و ثبت‌نام و پیگیری هم ساده بماند.",
+        a: "دو پروژه‌ی تحویل‌شده در حوزه‌ی آموزش داریم، کدچی و کنجد، و دو پروژه‌ی IMAT هم در حال توسعه است. چالش همیشگی این حوزه این است که یادگیری جذاب باشد و ثبت‌نام و پیگیری هم ساده بماند.",
         details: [p("برای همین هر دو پروژه بازی‌وارند. جزئیات هر کدام را در صفحه‌ی صنعت آموزش ببینید."), links(["طراحی سایت آموزشی", "/industries/education"])],
       },
       {
@@ -42,7 +42,7 @@ export const pageExtra: Extra = {
     en: [
       {
         q: "Education website design: what have we built?",
-        a: "We have two education projects: Codechee and Konjed. The problem in this field is usually that learning has to feel engaging while enrollment and follow-up stay simple.",
+        a: "We have two delivered education projects, Codechee and Konjed, and two IMAT projects in development. The problem in this field is usually that learning has to feel engaging while enrollment and follow-up stay simple.",
         details: [p("So both projects are game-like. See each one on the education industry page."), links(["Education website design", "/industries/education"])],
       },
       {

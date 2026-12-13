@@ -134,13 +134,10 @@ export function Header({ locale, common, pillars, servicesLabel, book }: HeaderP
           </Link>
           <a
             {...bookProps}
-            className="hidden h-12 items-center gap-3 rounded-full bg-ink text-paper transition-[background-color,color,transform] duration-300 ps-1.5 pe-6 hover:-translate-y-0.5 hover:bg-orange hover:text-ink md:flex"
+            className="hidden h-12 items-center rounded-full bg-ink text-paper transition-[background-color,color,transform] duration-300 px-6 hover:-translate-y-0.5 hover:bg-orange hover:text-ink md:flex"
             data-track="cta"
             data-track-label="header_book"
           >
-            <span aria-hidden="true" className="flex size-9 items-center justify-center rounded-full bg-orange text-lg font-extrabold text-ink">
-              {common.bookInitial}
-            </span>
             <span className="whitespace-nowrap text-base font-semibold 2xl:text-[17px]"><RollText>{common.bookCall}</RollText></span>
             {book.external && <span className="sr-only"> {common.opensNewTab}</span>}
           </a>

@@ -12,6 +12,44 @@ const p = (text: string) => ({ kind: "p" as const, text });
 const steps = (items: string[]) => ({ kind: "steps" as const, items });
 
 export const care: Care = {
+  "exam-abad": {
+    fa: [
+      {
+        q: "در اگزم آباد بیش از همه روی چه چیزی وسواس داریم؟",
+        a: "اینکه هیچ پاسخی گم نشود. داوطلبی که صد دقیقه وقت گذاشته، نباید به خاطر قطعی اینترنت یا بسته شدن اتفاقی صفحه نتیجه‌اش را از دست بدهد.",
+        details: [steps(["ذخیره‌ی هر پاسخ روی سرور", "صف آفلاین برای زمان قطعی", "زمان‌سنج واحد از سمت سرور"])],
+      },
+    ],
+    en: [
+      {
+        q: "What gets the most care on Exam Abad?",
+        a: "That no answer is ever lost. A candidate who has spent a hundred minutes should not lose the result to a dropped connection or an accidentally closed page.",
+        details: [steps(["Every answer saved on the server", "An offline queue while the connection is down", "One timer, kept by the server"])],
+      },
+    ],
+  },
+  "imat-quiz-arena": {
+    fa: [
+      {
+        q: "در ربات مسابقه بیش از همه روی چه چیزی وسواس داریم؟",
+        a: "انصاف بازی. اگر بازیکنی حس کند سرعت اینترنت دیگری یا یک ترفند ساده نتیجه را عوض کرده، دیگر برنمی‌گردد. برای همین زمان، امتیاز و پاسخ درست همه در اختیار سرور است.",
+        details: [
+          steps(["زمان‌گیری سمت سرور", "پنهان ماندن پاسخ تا بسته شدن سؤال", "دکمه‌های امضاشده و ثبت فقط یک پاسخ برای هر نفر"]),
+          p("دومین دغدغه خوانایی است. فرمول شیمی و جدول ژنتیک در متن ساده‌ی پیام‌رسان به هم می‌ریزد، برای همین سؤال‌ها به تصویر تبدیل می‌شوند و روی هر گوشی یک‌شکل دیده می‌شوند."),
+        ],
+      },
+    ],
+    en: [
+      {
+        q: "What gets the most care on the quiz bot?",
+        a: "Fairness. A player who feels that someone else's connection or a simple trick changed the result will not come back, so time, score and the correct answer all stay with the server.",
+        details: [
+          steps(["Server-side timing", "The answer stays hidden until the question closes", "Signed buttons and one answer per player"]),
+          p("The second concern is readability. Chemical formulas and genetics tables break apart in plain messenger text, so questions are rendered as images and look the same on every phone."),
+        ],
+      },
+    ],
+  },
   codechee: {
     fa: [
       {

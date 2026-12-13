@@ -22,6 +22,9 @@ const fa = (v: number) => fmt.n(v, "fa");
 const askFa = (href: string, label: string): Answer["details"] => [{ kind: "links", items: [{ label, href }, { label: "رزرو بررسی رایگان", href: "/contact" }] }];
 const askEn = (href: string, label: string): Answer["details"] => [{ kind: "links", items: [{ label, href }, { label: "Book the free audit", href: "/contact" }] }];
 
+const p = (text: string) => ({ kind: "p" as const, text });
+const links = (items: { label: string; href: string }[]) => ({ kind: "links" as const, items });
+
 const raw: More = {
   "ai-real-estate-os": {
     fa: [
@@ -150,6 +153,112 @@ const raw: More = {
   },
 
   // ============================================================================================ stores and brands
+  "exam-abad": {
+    fa: [
+      {
+        q: "اگزم آباد برای چه کسی ساخته می‌شود؟",
+        a: "برای داوطلبان IMAT، آزمون ورودی رشته‌ی پزشکی به زبان انگلیسی در ایتالیا، که می‌خواهند پیش از آزمون اصلی خودشان را در همان قالب بسنجند. رابط آزمون انگلیسی است، چون خود آزمون هم انگلیسی است.",
+        details: [
+          p("قالبی که پلتفرم پیاده می‌کند همان قالب رسمی است: ۶۰ سؤال در ۱۰۰ دقیقه، ۱٫۵ امتیاز برای پاسخ درست و ۰٫۴ نمره‌ی منفی برای پاسخ غلط. سؤال‌ها در پنج بخش‌اند: درک مطلب و اطلاعات عمومی، استدلال منطقی، زیست‌شناسی، شیمی و ریاضی و فیزیک."),
+          p("پروژه هنوز تمام نشده است. تصویرهای این صفحه از نسخه‌ی در حال ساخت گرفته شده‌اند و نمره و رتبه‌ای که در کارنامه می‌بینید داده‌ی نمونه است، نه نتیجه‌ی یک داوطلب واقعی. تا وقتی آماده نشده، نشانی سایت را هم اینجا نمی‌گذاریم."),
+        ],
+      },
+      {
+        q: "اگر وسط آزمون اینترنت قطع شود چه اتفاقی می‌افتد؟",
+        a: "پاسخ‌ها در یک صف روی دستگاه می‌مانند و با برگشتن اتصال به سرور فرستاده می‌شوند. داوطلب می‌تواند ادامه دهد و اگر صفحه را ببندد و دوباره باز کند، از همان جا پیش می‌رود.",
+        details: [
+          p("زمان‌سنج را سرور نگه می‌دارد، نه ساعت گوشی یا لپ‌تاپ. به این ترتیب همه همان مقدار وقت دارند و عوض کردن ساعت دستگاه اثری ندارد. ناوبر سؤال‌ها هم نشان می‌دهد کدام سؤال پاسخ داده شده و کدام برای مرور علامت خورده است."),
+          p("برای داوطلب داخل ایران، طرح معماری سرور اصلی را داخل کشور می‌گذارد و یک نشانی بین‌المللی برای داوطلبان خارج دارد. فایل‌ها و فونت‌ها هم از خود سرور می‌آیند و پلتفرم به شبکه‌ی توزیع محتوای خارجی وابسته نیست."),
+        ],
+      },
+      {
+        q: "کارنامه و پنل مدیریت چه کاری می‌کنند؟",
+        a: "کارنامه نمره‌ی کل، رتبه و میانگین کلاس را کنار تفکیک درس‌ها نشان می‌دهد و داوطلب می‌تواند هر سؤال را با پاسخ درست و توضیحش مرور کند. پنل مدیریت برای تیم طراح آزمون است.",
+        details: [
+          p("طراح سؤال فرمول، نماد شیمی و تصویر را در ویرایشگر وارد می‌کند و مدیر ارشد حساب داوطلبان و آزمون‌ها را مدیریت می‌کند. سه نقش جدا داریم: مدیر ارشد، طراح سؤال و داوطلب، تا هر کس فقط همان چیزی را ببیند که به کارش مربوط است."),
+          links([{ label: "طراحی سایت آموزشی", href: "/industries/education" }, { label: "رزرو بررسی رایگان", href: "/contact" }]),
+        ],
+      },
+    ],
+    en: [
+      {
+        q: "Who is Exam Abad for?",
+        a: "IMAT candidates, meaning people applying to English-taught medicine in Italy, who want to test themselves in the same format before the real sitting. The exam interface is in English because the exam is.",
+        details: [
+          p("The platform follows the official format: 60 questions in 100 minutes, 1.5 points for a correct answer and minus 0.4 for a wrong one. The questions fall into five sections: reading and general knowledge, logical reasoning, biology, chemistry, and mathematics with physics."),
+          p("The project is not finished. The pictures on this page come from the version under construction, and the score and rank on the report card are sample data, not a real candidate's result. Until it is ready we do not publish its address here."),
+        ],
+      },
+      {
+        q: "What happens if the connection drops during an exam?",
+        a: "Answers wait in a queue on the device and are sent to the server when the connection returns. The candidate keeps working, and closing and reopening the page continues from the same place.",
+        details: [
+          p("The server keeps the timer, not the clock of the phone or laptop, so everyone gets the same amount of time and changing the device clock does nothing. The question navigator shows which questions are answered and which are flagged for review."),
+          p("For candidates inside Iran, the architecture places the main server in the country and offers an international address for those abroad. Files and fonts are served by the platform itself, without depending on a foreign content delivery network."),
+        ],
+      },
+      {
+        q: "What do the report card and the admin area do?",
+        a: "The report card puts the total score, rank and class average next to a breakdown by subject, and the candidate can review each question with the correct answer and its explanation. The admin area is for the people who write and run the exams.",
+        details: [
+          p("A question designer enters formulas, chemistry notation and images in an editor, while a super admin manages candidate accounts and exams. There are three separate roles, super admin, question designer and candidate, so each person sees only what their work needs."),
+          links([{ label: "Education website design", href: "/industries/education" }, { label: "Book the free audit", href: "/contact" }]),
+        ],
+      },
+    ],
+  },
+  "imat-quiz-arena": {
+    fa: [
+      {
+        q: "یک دست بازی در ربات چطور پیش می‌رود؟",
+        a: "یک نفر در گروه دستور شروع مسابقه را می‌فرستد، بقیه دکمه‌ی آماده‌ام را می‌زنند و ربات سؤال‌ها را یکی‌یکی می‌فرستد. پاسخ درستِ سریع‌تر امتیاز بیشتری دارد و آخر بازی رتبه‌بندی در همان گروه منتشر می‌شود.",
+        details: [
+          p("سؤال‌ها از زیست‌شناسی، شیمی، فیزیک، ریاضی و منطق‌اند و هر کدام به شکل یک کارت تصویری می‌رسد تا فرمول و جدول روی هر گوشی درست دیده شود. بعد از بسته شدن سؤال، پاسخ درست، توضیح کوتاه و سریع‌ترین بازیکن نشان داده می‌شود."),
+          p("بیرون از بازی گروهی هم می‌شود تک‌نفره تمرین کرد، چالش روزانه و حالت‌های بقا و سرعت را امتحان کرد، مأموریت‌های روز را دید و پیشرفت خود را درس‌به‌درس دنبال کرد."),
+        ],
+      },
+      {
+        q: "جلوی تقلب چطور گرفته می‌شود؟",
+        a: "همه‌ی تصمیم‌ها سمت سرور است. زمان پاسخ را سرور اندازه می‌گیرد، پاسخ درست پیش از بسته شدن سؤال در هیچ پیامی نیست و دکمه‌ها امضا دارند تا کسی نتواند آن‌ها را جعل یا تکرار کند.",
+        details: [
+          p("پاسخ‌های خیلی سریع و مشکوک علامت می‌خورند تا مدیر بررسی‌شان کند. با این حال هیچ رباتی نمی‌تواند جلوی پرسیدن پاسخ از دوست یا جست‌وجو در اینترنت را کامل بگیرد؛ زمان کوتاه هر سؤال و امتیاز سرعت فقط این کار را سخت‌تر می‌کند."),
+        ],
+      },
+      {
+        q: "سؤال‌ها از کجا می‌آیند و الان ربات در چه مرحله‌ای است؟",
+        a: "تیم می‌تواند سؤال‌ها را از فایل وارد کند و بازیکن‌ها هم می‌توانند سؤال پیشنهاد بدهند. هیچ سؤال پیشنهادی بدون تأیید مدیر وارد بازی نمی‌شود.",
+        details: [
+          p("پنل مدیریت آمار کلی، بانک سؤال، گزارش خطای سؤال‌ها، نقش کاربران، ارسال اطلاعیه و تاریخچه‌ی تغییرات را یک‌جا دارد. ربات هنوز در حال توسعه است و روی تلگرام واقعی راه‌اندازی نشده؛ تصویرهای این صفحه طرح محصول با داده‌ی نمایشی و بازیکنان خیالی‌اند."),
+          links([{ label: "اتوماسیون و هوش مصنوعی", href: "/services/ai-automation" }, { label: "رزرو بررسی رایگان", href: "/contact" }]),
+        ],
+      },
+    ],
+    en: [
+      {
+        q: "How does one game run in the bot?",
+        a: "Someone in the group sends the quiz command, the others tap Ready, and the bot posts the questions one at a time. A faster correct answer earns more points, and the ranking is posted in the same group at the end.",
+        details: [
+          p("Questions cover biology, chemistry, physics, maths and logic, and each one arrives as an image card so formulas and tables look right on any phone. Once a question closes, the correct answer, a short explanation and the fastest player are shown."),
+          p("Outside group games a player can practise alone, try the daily challenge, survival and speed rounds, check the day's missions and follow their accuracy subject by subject."),
+        ],
+      },
+      {
+        q: "How is cheating handled?",
+        a: "Every decision is made on the server. The server measures answer time, the correct answer appears in no message before the question closes, and buttons are signed so they cannot be forged or replayed.",
+        details: [
+          p("Suspiciously fast answers are flagged for an admin to look at. No bot can fully stop someone from asking a friend or searching online, though; a short time limit and speed scoring only make it harder."),
+        ],
+      },
+      {
+        q: "Where do the questions come from, and what stage is the bot at?",
+        a: "The team can import questions from a file and players can suggest their own. No suggested question enters a game until a moderator approves it.",
+        details: [
+          p("The admin dashboard holds the overview, question bank, question reports, user roles, announcements and an audit log in one place. The bot is still in development and has not yet been run against real Telegram; the pictures on this page are product mockups with demo data and fictional players."),
+          links([{ label: "AI and automation", href: "/services/ai-automation" }, { label: "Book the free audit", href: "/contact" }]),
+        ],
+      },
+    ],
+  },
   "nira-perfume": {
     fa: [
       {

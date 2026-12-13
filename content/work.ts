@@ -48,6 +48,8 @@ export interface Project {
   /** What it is: drives the card label, cover alt text and the Persian case-study title. */
   type: ProjectType;
   featured?: boolean;
+  /** Not finished yet: shown as a case study but not counted as shipped. */
+  inDevelopment?: boolean;
   pillars: PillarId[];
   /** Industry ids (content › industries.items) this project is listed under on /industries. */
   industries?: string[];
@@ -206,6 +208,90 @@ export const projects: Project[] = [
         "مدرسه‌ی مهارت و ویترین پروژه‌های هنرجوها",
       ],
       results: [], // TODO(owner): a measurable result and a client quote for this project (SEO-GUIDELINE D10)
+    },
+  },
+  {
+    slug: "exam-abad",
+    status: "published",
+    inDevelopment: true,
+    type: "product",
+    pillars: ["product", "web"],
+    industries: ["education"],
+    tone: "graphite",
+    cover: "/work/exam-abad/cover-art.jpg",
+    gallery: [desktop("/work/exam-abad/shot-1.jpg"), desktop("/work/exam-abad/shot-2.jpg"), desktop("/work/exam-abad/shot-3.jpg")],
+    stack: ["React", "NestJS", "Prisma", "PostgreSQL", "Redis", "BullMQ", "Docker", "nginx"],
+    en: {
+      title: "Exam Abad",
+      client: "Exam Abad",
+      sector: "Education · IMAT mock exams · In development",
+      summary: "An online mock-exam platform for the IMAT, the Italian medical school admission test, in the official format: timed exam room, instant saving and a report card by subject. Still in development.",
+      challenge:
+        "A mock exam is only useful if it behaves like the real one, and if nobody loses answers when the connection drops. Candidates in Iran also need it to open without a VPN.",
+      built: [
+        "An exam room with a server-synced timer and a question navigator",
+        "Answers saved on the server as they are clicked, with an offline queue",
+        "A report card by subject with a question-by-question review",
+        "An admin area with a question editor for formulas and images",
+      ],
+      results: [], // TODO(owner): add once the platform is live.
+    },
+    fa: {
+      title: "اگزم آباد",
+      client: "اگزم آباد",
+      sector: "آموزش · آزمون آزمایشی IMAT · در حال توسعه",
+      summary: "پلتفرم آزمون آزمایشی آنلاین برای IMAT، آزمون ورودی پزشکی ایتالیا، با قالب رسمی: اتاق آزمون زمان‌دار، ذخیره‌ی لحظه‌ای پاسخ و کارنامه‌ی درس‌به‌درس. هنوز در حال توسعه است.",
+      challenge:
+        "آزمون آزمایشی وقتی به درد می‌خورد که مثل آزمون اصلی رفتار کند و با قطع اینترنت هیچ پاسخی گم نشود. داوطلب داخل ایران هم باید بدون فیلترشکن به آن برسد.",
+      built: [
+        "اتاق آزمون با زمان‌سنج هماهنگ با سرور و ناوبر سؤال‌ها",
+        "ذخیره‌ی پاسخ روی سرور با هر کلیک، همراه صف آفلاین",
+        "کارنامه‌ی درس‌به‌درس و مرور تک‌تک سؤال‌ها",
+        "پنل مدیریت با ویرایشگر سؤال برای فرمول و تصویر",
+      ],
+      results: [], // TODO(owner): add once the platform is live.
+    },
+  },
+  {
+    slug: "imat-quiz-arena",
+    status: "published",
+    inDevelopment: true,
+    type: "product",
+    pillars: ["product", "ai"],
+    industries: ["education"],
+    tone: "ink",
+    cover: "/work/imat-quiz-arena/cover-art.jpg",
+    gallery: [1, 2, 3, 4, 5, 6, 7].map((i) => desktop(`/work/imat-quiz-arena/shot-${i}.jpg`)),
+    stack: ["TypeScript", "grammY", "Fastify", "PostgreSQL", "Redis", "MathJax", "Docker"],
+    en: {
+      title: "IMAT Quiz Arena",
+      client: "IMAT Quiz Arena",
+      sector: "Education · Telegram bot · In development",
+      summary: "A Telegram bot that turns IMAT revision into a group game: timed questions, points for faster correct answers and a ranking at the end. Still in development.",
+      challenge:
+        "A quiz inside a group chat is only fun if it is fair. Time has to be measured by the server, the correct answer must not leak before the question closes, and formulas have to stay readable on a phone.",
+      built: [
+        "A live group game with a lobby, timed questions and a final ranking",
+        "Question cards rendered as images, with formulas and tables",
+        "Solo practice, daily challenge, ranks and missions",
+        "An admin dashboard for questions, reports, users and announcements",
+      ],
+      results: [], // TODO(owner): add once the bot runs for real players.
+    },
+    fa: {
+      title: "IMAT Quiz Arena",
+      client: "IMAT Quiz Arena",
+      sector: "آموزش · ربات تلگرام · در حال توسعه",
+      summary: "ربات تلگرامی که مرور درس‌های IMAT را به بازی گروهی تبدیل می‌کند: سؤال زمان‌دار، امتیاز بیشتر برای پاسخ درست سریع‌تر و رتبه‌بندی پایانی. هنوز در حال توسعه است.",
+      challenge:
+        "مسابقه در گروه تلگرام وقتی لذت دارد که منصفانه باشد. زمان را باید سرور اندازه بگیرد، پاسخ درست نباید پیش از بسته شدن سؤال لو برود و فرمول‌ها باید روی گوشی خوانا بمانند.",
+      built: [
+        "بازی گروهی زنده با اتاق انتظار، سؤال زمان‌دار و رتبه‌بندی پایانی",
+        "کارت سؤال به شکل تصویر، همراه فرمول و جدول",
+        "تمرین تک‌نفره، چالش روزانه، رتبه و مأموریت",
+        "پنل مدیریت برای سؤال‌ها، گزارش‌ها، کاربران و اطلاعیه‌ها",
+      ],
+      results: [], // TODO(owner): add once the bot runs for real players.
     },
   },
   {

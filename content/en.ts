@@ -5,7 +5,7 @@ import { projects } from "./work";
 // Figures come from content/facts.ts (project count from content/work.ts): docs/seo G-06.
 const n = (v: number) => fmt.n(v, "en");
 const sprint = fmt.span(facts.timelines.automationSprintWeeks, "en");
-const shipped = n(projects.filter((p) => p.status === "published").length);
+const shipped = n(projects.filter((p) => p.status === "published" && !p.inDevelopment).length);
 const workflows = n(facts.projects.realEstate.n8nWorkflows);
 
 /**
@@ -80,7 +80,6 @@ export const en: Dict = {
     ],
     langSwitch: { label: "فارسی", hrefLang: "fa", ariaLabel: "نسخه‌ی فارسی" },
     bookCall: "Book a free growth audit",
-    bookInitial: "B",
     startProject: "Start a project",
     learnMore: "Learn more",
     backHome: "Back home",
@@ -137,7 +136,7 @@ export const en: Dict = {
     },
     "/about": {
       title: "About Bellona: engineers from Sharif University",
-      description: "About Bellona: a four-person engineering team from Sharif University of Technology that builds websites and products and automates repetitive work with AI.",
+      description: "About Bellona: a five-person team from Sharif University of Technology that builds websites and products and automates repetitive work with AI.",
     },
     "/contact": {
       title: "Contact us and book a free growth audit",
@@ -800,6 +799,14 @@ export const en: Dict = {
         role: "CMO",
         skills: ["Content production", "Marketing"],
         education: "Industrial Engineering student, Sharif University of Technology",
+      },
+      {
+        id: "darya-banihashemi",
+        name: "Darya Banihashemi",
+        initials: "DB",
+        role: "Marketing team member",
+        skills: ["Marketing"],
+        education: "Computer Engineering student, Sharif University of Technology",
       },
     ],
   },

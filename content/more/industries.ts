@@ -33,7 +33,7 @@ const base: More = {
       },
       {
         q: "در حوزه‌ی آموزش چه پروژه‌هایی داریم؟",
-        a: `${nFa(count("education"))} پروژه در این حوزه داریم: کدچی (پلتفرم یادگیری برنامه‌نویسی و هوش مصنوعی با استارکمپ‌ها) و کنجد (مهارت‌های زندگی با بازی).`,
+        a: `${nFa(count("education"))} پروژه در این حوزه داریم: کدچی (پلتفرم یادگیری برنامه‌نویسی و هوش مصنوعی با استارکمپ‌ها) ، کنجد (مهارت‌های زندگی با بازی)، و دو پروژه‌ی در حال توسعه برای داوطلبان IMAT: اگزم آباد و ربات IMAT Quiz Arena.`,
         details: [links("education", "fa")],
       },
       {
@@ -57,7 +57,7 @@ const base: More = {
       },
       {
         q: "Which education projects have we done?",
-        a: `We have ${nEn(count("education"))} projects in this field: Codechee (a programming and AI learning platform with Starcamps) and Konjed (life skills through play).`,
+        a: `We have ${nEn(count("education"))} projects in this field: Codechee (a programming and AI learning platform with Starcamps) Konjed (life skills through play), and two projects for IMAT candidates that are still in development: Exam Abad and the IMAT Quiz Arena bot.`,
         details: [links("education", "en")],
       },
       {

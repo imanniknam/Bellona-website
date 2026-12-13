@@ -1,4 +1,5 @@
 import { facts, fmt } from "./facts";
+import { planPosts } from "./blog-posts";
 
 /**
  * The blog (/blog). Posts come from the content plan (bellona_content_plan.xlsx); each one is written only from
@@ -292,6 +293,7 @@ export const posts: Post[] = [
       closing: "If a job in your business is repeated by hand every week, that is a good place to start.",
     },
   },
+  ...planPosts,
 ];
 
 export const blogHub = {

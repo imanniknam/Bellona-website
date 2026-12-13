@@ -36,7 +36,7 @@ export const facts = {
     n8nRetainerMonthly: null as PriceRange | null,
   },
   counts: {
-    /** Team section: four members. */
+    /** Team section: five members. */
     teamMembers: 4,
     /** The site is built in English and Persian. */
     languages: 2,

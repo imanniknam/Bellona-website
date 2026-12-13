@@ -5,7 +5,7 @@ import { projects } from "./work";
 // Figures come from content/facts.ts (project count from content/work.ts): docs/seo G-06.
 const n = (v: number) => fmt.n(v, "fa");
 const sprint = fmt.span(facts.timelines.automationSprintWeeks, "fa");
-const shipped = n(projects.filter((p) => p.status === "published").length);
+const shipped = n(projects.filter((p) => p.status === "published" && !p.inDevelopment).length);
 const workflows = n(facts.projects.realEstate.n8nWorkflows);
 
 /**
@@ -74,7 +74,6 @@ export const fa: Dict = {
     ],
     langSwitch: { label: "EN", hrefLang: "en", ariaLabel: "EN, English version" },
     bookCall: "رزرو بررسی رایگان",
-    bookInitial: "ب",
     startProject: "شروع پروژه",
     learnMore: "بیشتر بدانید",
     backHome: "بازگشت به خانه",
@@ -131,7 +130,7 @@ export const fa: Dict = {
     },
     "/about": {
       title: "درباره‌ی بلونا؛ تیم طراحی سایت از دانشگاه شریف",
-      description: "درباره‌ی بلونا: تیم چهارنفره‌ی مهندسی از دانشگاه صنعتی شریف که سایت و محصول می‌سازد و کارهای تکراری را با هوش مصنوعی خودکار می‌کند.",
+      description: "درباره‌ی بلونا: تیم پنج‌نفره‌ای از دانشجوهای دانشگاه صنعتی شریف که سایت و محصول می‌سازد و کارهای تکراری را با هوش مصنوعی خودکار می‌کند.",
     },
     "/contact": {
       title: "سفارش طراحی سایت و مشاوره رایگان",
@@ -792,6 +791,14 @@ export const fa: Dict = {
         role: "مدیر بازاریابی (CMO)",
         skills: ["تولید محتوا", "بازاریابی"],
         education: "دانشجوی مهندسی صنایع، دانشگاه صنعتی شریف",
+      },
+      {
+        id: "darya-banihashemi",
+        name: "دریا بنی‌هاشمی",
+        initials: "دب",
+        role: "عضو تیم مارکتینگ",
+        skills: ["بازاریابی"],
+        education: "دانشجوی مهندسی کامپیوتر، دانشگاه صنعتی شریف",
       },
     ],
   },

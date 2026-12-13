@@ -166,7 +166,6 @@ export interface Dict {
     nav: { key: "work" | "offers" | "services" | "partner" | "industries" | "guides" | "about" | "contact"; label: string; href: string }[];
     langSwitch: { label: string; hrefLang: Locale; ariaLabel: string };
     bookCall: string;
-    bookInitial: string;
     startProject: string;
     learnMore: string;
     backHome: string;
