@@ -17,6 +17,7 @@ export function Answers({
   draft = false,
   needsLabel = "",
   tocLabel,
+  collapsed = false,
 }: {
   answers: Answer[];
   locale: Locale;
@@ -24,6 +25,8 @@ export function Answers({
   needsLabel?: string;
   /** When set, a table of contents with anchor links to every question is shown first (long guides). */
   tocLabel?: string;
+  /** On the main pages each question opens on click, so the page stays short; the text is still in the HTML. */
+  collapsed?: boolean;
 }) {
   const shown = answers.filter((x) => x.a !== null || draft);
   return (
@@ -44,11 +47,13 @@ export function Answers({
       )}
       {shown.map((x, i) => {
         const id = `q-${i + 1}`;
-        return (
-          <section key={x.q} aria-labelledby={id} className="flex scroll-mt-24 flex-col gap-5 border-t border-line py-10">
-            <h2 id={id} className="t-h3">
-              {x.q}
-            </h2>
+        const heading = (
+          <h2 id={id} className={collapsed ? "t-h3 text-[19px]" : "t-h3"}>
+            {x.q}
+          </h2>
+        );
+        const body = (
+          <>
             {x.a === null ? (
               <p className="rounded-2xl border border-dashed border-orange px-5 py-4 text-muted">
                 {needsLabel} {(x.needs ?? []).map((n) => digits(n, locale)).join(locale === "fa" ? "، " : ", ")}
@@ -121,6 +126,30 @@ export function Answers({
                 </ul>
               );
             })}
+          </>
+        );
+        return (
+          <section
+            key={x.q}
+            aria-labelledby={id}
+            className={`flex scroll-mt-24 flex-col gap-5 border-t border-line ${collapsed ? "py-5 last:border-b" : "py-10"}`}
+          >
+            {collapsed ? (
+              <details className="group">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
+                  {heading}
+                  <span aria-hidden="true" className="text-2xl text-orange-text transition-transform group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+                <div className="flex flex-col gap-5 pt-4">{body}</div>
+              </details>
+            ) : (
+              <>
+                {heading}
+                {body}
+              </>
+            )}
           </section>
         );
       })}

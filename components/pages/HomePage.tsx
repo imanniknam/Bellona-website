@@ -4,9 +4,8 @@ import { RootLinks } from "../RootLinks";
 import { Contact } from "../sections/Contact";
 import { Faq } from "../sections/Faq";
 import { Hero } from "../sections/Hero";
-import { Offers, Promises } from "../sections/Offers";
+import { Offers } from "../sections/Offers";
 import { Problems } from "../sections/Problems";
-import { Start } from "../sections/Start";
 import { System } from "../sections/System";
 import { Team } from "../sections/Team";
 import { Testimonials } from "../sections/Testimonials";
@@ -14,7 +13,8 @@ import { Work } from "../sections/Work";
 
 /**
  * Home: one story, in order. What we sell (hero) → the pain → the core offer
- * → ways to start → work → how it goes → promises → who builds it → objections → contact.
+ * → ways to start → work → who builds it → objections → contact. Kept short on purpose: the process and
+ * the written promises live on /offers.
  */
 export function HomePage({ locale }: { locale: Locale }) {
   const d = getDict(locale);
@@ -28,12 +28,10 @@ export function HomePage({ locale }: { locale: Locale }) {
       <System d={d} />
       <Offers d={d} />
       <Work d={d} />
-      <Start d={d} />
-      <Promises d={d} />
       <Team d={d} />
       <Testimonials d={d} />
       {/* Objection handling: price, timeline, existing site, ownership, international. */}
-      <Faq d={d} items={d.faq.items.slice(0, 5)} />
+      <Faq d={d} items={d.faq.items.slice(0, 4)} />
       <Contact d={d} />
     </>
   );

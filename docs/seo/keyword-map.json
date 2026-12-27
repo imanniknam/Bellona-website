@@ -1,7 +1,7 @@
 {
   "_note": "Main keyword per page (SEO-GUIDELINE F): one per page, never shared. fa = Persian page (/), en = English page (/en). `related` are secondary terms used naturally in the text, FAQ and headings. Volumes and current rankings: TODO(owner) from Search Console and a keyword tool; none are measured here.",
   "pages": [
-    { "path": "/", "cluster": "Brand", "fa": "آژانس بلونا", "en": "Bellona Agency", "related": ["بلونا", "طراحی سایت اختصاصی", "اتوماسیون هوش مصنوعی"], "h1Exempt": true },
+    { "path": "/", "cluster": "Brand", "fa": "بلونا", "en": "Bellona Agency", "related": ["آژانس بلونا", "طراحی سایت اختصاصی", "اتوماسیون هوش مصنوعی"], "h1Exempt": true },
     { "path": "/about", "cluster": "Brand", "fa": "درباره بلونا", "en": "about Bellona", "related": ["تیم بلونا", "دانشگاه شریف"] },
     { "path": "/services/website-design", "cluster": "Website design core", "fa": "طراحی سایت", "en": "website design", "related": ["شرکت طراحی سایت", "آژانس طراحی سایت", "طراحی سایت اختصاصی", "طراحی سایت بدون قالب", "طراحی سایت حرفه‌ای", "سفارش طراحی سایت", "طراحی وب‌سایت"] },
     { "path": "/guides/website-design-cost", "cluster": "Price", "fa": "قیمت طراحی سایت", "en": "website design cost", "related": ["هزینه طراحی سایت", "تعرفه طراحی سایت ۱۴۰۵"] },

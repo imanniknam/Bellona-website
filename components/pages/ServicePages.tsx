@@ -70,7 +70,7 @@ export function ServicesPage({ locale }: { locale: Locale }) {
       </section>
       {(pageMore["/services"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/services"][locale]} locale={locale} />
+          <Answers answers={pageMore["/services"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/services"][locale])} />
         </div>
       )}
@@ -205,7 +205,7 @@ export function PillarPage({ locale, slug }: { locale: Locale; slug: string }) {
       {/* The in-depth questions for this service (content/more/pillars.ts), answer-first. */}
       {(pillarMore[p.id]?.[locale] ?? []).length > 0 && (
         <>
-          <Answers answers={pillarMore[p.id][locale]} locale={locale} />
+          <Answers answers={pillarMore[p.id][locale]} locale={locale} collapsed />
         </>
       )}
 

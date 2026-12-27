@@ -85,7 +85,7 @@ export function OffersPage({ locale }: { locale: Locale }) {
       <Start d={d} />
       {(pageMore["/offers"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/offers"][locale]} locale={locale} />
+          <Answers answers={pageMore["/offers"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/offers"][locale])} />
         </div>
       )}

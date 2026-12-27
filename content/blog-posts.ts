@@ -607,3 +607,510 @@ export const planPosts: Post[] = [
     },
   },
 ];
+
+/** Content plan rows 2, 3, 5, 6 and 11. No prices, figures or results beyond what the site already states. */
+const batch3 = { status: "published" as const, published: "2026-12-27", updated: "2026-12-27" };
+
+planPosts.push(
+  {
+    ...batch3,
+    slug: "business-automation-cost",
+    author: "Iman Niknam|ایمان نیک‌نام",
+    category: "ai",
+    minutes: 5,
+    keyword: "هزینه اتوماسیون کسب و کار",
+    links: [
+      { href: "/offers", en: "Packages and ways to start", fa: "پکیج‌ها و راه‌های شروع" },
+      { href: "/contact", en: "Ask for a quote", fa: "درخواست قیمت" },
+      { href: "/services/ai-automation", en: "AI automation service", fa: "خدمت اتوماسیون هوش مصنوعی" },
+    ],
+    fa: {
+      metaTitle: "هزینه اتوماسیون کسب‌وکار چقدر است؟",
+      metaDescription:
+        "هزینه اتوماسیون کسب و کار به تعداد مسیرها، اتصال‌ها و هزینه‌ی ماهانه‌ی ابزارها بستگی دارد. عوامل قیمت ایجنت و چت‌بات و زمان اجرا را بشناسید.",
+      h1: "**هزینه اتوماسیون کسب و کار** و ایجنت هوش مصنوعی چقدر است؟",
+      answer:
+        "هزینه اتوماسیون کسب و کار عدد ثابتی ندارد. سه چیز آن را می‌سازد: ساخت مسیرها، اتصال به ابزارهای فعلی شما و هزینه‌ی جاری سرور و مدل هوش مصنوعی. قیمت قطعی بعد از دیدن فرایند و پیش از پرداخت، مکتوب اعلام می‌شود.",
+      intro:
+        "هر کس پیش از دیدن کارتان قیمت دقیق بدهد، حدس زده است. ولی می‌توانید بفهمید پول کجا خرج می‌شود تا پیشنهادها را درست مقایسه کنید.",
+      sections: [
+        s("factors", "چه چیزهایی قیمت را تعیین می‌کند؟",
+          table("عوامل مؤثر بر هزینه‌ی اتوماسیون", ["عامل", "اثر آن بر هزینه"], [
+            ["تعداد مسیرها", "هر گردش‌کار جدا طراحی، آزمایش و مستند می‌شود"],
+            ["اتصال‌ها", "ابزاری که API خوب ندارد وقت بیشتری می‌گیرد"],
+            ["تصمیم هوشمند", "وقتی سیستم باید متن را بفهمد، مدل هوش مصنوعی و ارزیابی پاسخ لازم است"],
+            ["کیفیت داده", "داده‌ی پراکنده و تکراری اول باید مرتب شود"],
+            ["تحویل و پشتیبانی", "آموزش تیم، پشتیبان‌گیری و رسیدگی به خطاها"],
+          ]),
+        ),
+        s("running", "هزینه‌ی یک‌بار و هزینه‌ی ماهانه را جدا ببینید",
+          p("ساخت سیستم یک هزینه‌ی مشخص است. بعد از تحویل، سرور، اشتراک ابزارها و مصرف مدل هوش مصنوعی هزینه‌ی جاری دارند. پیشنهادی که این دو را جدا ننوشته باشد، مقایسه‌شدنی نیست."),
+          p("ساختن روی ابزاری که می‌شود روی سرور خودتان نصب کرد، مثل n8n، وابستگی به اشتراک ماهانه‌ی گران را کم می‌کند؛ در عوض نگهداری سرور به عهده‌ی شما یا پیمانکار است."),
+        ),
+        s("time", "اجرا چقدر طول می‌کشد؟",
+          p("دوره‌ی اتوماسیون ما ۲ تا ۴ هفته است. مسیر کوچک و روشن به ابتدای این بازه نزدیک است و کاری که چند اتصال و تصمیم هوشمند دارد به انتهای آن."),
+          note("از کوچک شروع کنید", "مسیری را انتخاب کنید که فراموشی در آن بیشترین ضرر را دارد. نتیجه‌ی همان مسیر معیار خوبی برای تصمیم بعدی است."),
+        ),
+        s("quote", "پیش از گرفتن قیمت چه چیزی آماده کنیم؟",
+          list(
+            "فهرست کارهایی که هر روز با دست تکرار می‌شوند.",
+            "ابزارهایی که الان استفاده می‌کنید، حتی اگر فقط اکسل و پیام‌رسان است.",
+            "تعداد تقریبی پیام یا درخواست در هفته.",
+            "اینکه موفقیت را با چه چیزی می‌سنجید: پاسخ سریع‌تر، پیگیری کامل یا وقت آزادشده.",
+          ),
+        ),
+      ],
+      faq: [
+        q("هزینه‌ی n8n چقدر است؟", "نسخه‌ی قابل نصب روی سرور خودتان برای بیشتر کاربردهای داخلی اشتراک ندارد و هزینه‌اش سرور و نگهداری است؛ نسخه‌ی ابری اشتراکی است."),
+        q("آیا اتوماسیون ارزان‌تر از استخدام است؟", "مقایسه‌ی درست، هزینه‌ی سیستم با وقتی است که تیم صرف کار تکراری می‌کند. آن ساعت‌ها را یک هفته یادداشت کنید و بعد تصمیم بگیرید."),
+        q("چرا قیمت آماده روی سایت ندارید؟", "چون دو کسب‌وکار با یک عنوان یکسان، مسیرها و ابزارهای متفاوتی دارند. عدد آماده یا زیادی بالا می‌شود یا وسط کار تغییر می‌کند."),
+      ],
+      closing: "فهرست کارهای تکراری‌تان را بفرستید تا بگوییم از کدام شروع کنید.",
+    },
+    en: {
+      metaTitle: "What does business automation cost?",
+      metaDescription:
+        "Business automation cost depends on the number of workflows, integrations and monthly tool fees. See what drives the price of an AI agent or chatbot.",
+      h1: "What do **business automation** and AI agents cost?",
+      answer:
+        "Business automation has no fixed price. Three things build it: the workflows, the connections to your current tools and the running cost of servers and AI models. A firm quote is given in writing after seeing the process and before payment.",
+      intro:
+        "Anyone who quotes an exact price before seeing your work is guessing. You can still learn where the money goes, so you can compare offers properly.",
+      sections: [
+        s("factors", "What decides the price?",
+          table("Factors behind automation cost", ["Factor", "Effect on cost"], [
+            ["Number of workflows", "Each one is designed, tested and documented separately"],
+            ["Integrations", "A tool without a good API takes longer"],
+            ["Smart decisions", "When the system must understand text, it needs an AI model and answer checks"],
+            ["Data quality", "Scattered, duplicated data has to be cleaned first"],
+            ["Handover and support", "Team training, backups and error handling"],
+          ]),
+        ),
+        s("running", "Separate one-off cost from monthly cost",
+          p("Building the system is a defined cost. After handover, the server, tool subscriptions and AI model usage are ongoing. An offer that does not list the two separately cannot be compared."),
+          p("Building on a tool you can host yourself, such as n8n, reduces dependence on expensive subscriptions, but someone has to look after the server."),
+        ),
+        s("time", "How long does it take?",
+          p("Our automation sprint runs 2 to 4 weeks. A small, clear path sits at the start of that range; work with several integrations and smart decisions sits at the end."),
+          note("Start small", "Pick the path where forgetting costs you the most. Its outcome is a good basis for the next decision."),
+        ),
+        s("quote", "What to prepare before asking for a quote",
+          list(
+            "The jobs your team repeats by hand every day.",
+            "The tools you use now, even if only spreadsheets and messengers.",
+            "Roughly how many messages or requests arrive each week.",
+            "How you will judge success: faster replies, complete follow-up or time freed.",
+          ),
+        ),
+      ],
+      faq: [
+        q("How much does n8n cost?", "The self-hosted edition has no subscription for most internal uses, so you pay for the server and upkeep; the cloud edition is a subscription."),
+        q("Is automation cheaper than hiring?", "Compare the system's cost with the time your team spends on repetitive work. Log those hours for a week, then decide."),
+        q("Why is there no price list on the site?", "Two businesses with the same label have different paths and tools. A ready figure would be too high or would change midway."),
+      ],
+      closing: "Send us your repeated jobs and we will tell you which to start with.",
+    },
+  },
+  {
+    ...batch3,
+    slug: "custom-website-vs-wordpress",
+    author: "Amirhossein Bazdar|امیرحسین بازدار",
+    category: "web",
+    minutes: 5,
+    keyword: "سایت اختصاصی یا وردپرس",
+    links: [
+      { href: "/services/website-design", en: "Website design service", fa: "خدمت طراحی سایت" },
+      { href: "/guides/website-design-cost", en: "Guide: website design cost", fa: "راهنما: قیمت طراحی سایت" },
+      { href: "/guides/migrate-wordpress-to-nextjs", en: "Guide: moving off WordPress", fa: "راهنما: انتقال سایت از وردپرس" },
+    ],
+    fa: {
+      metaTitle: "سایت اختصاصی یا وردپرس؟ کدام بهتر است",
+      metaDescription:
+        "سایت اختصاصی یا وردپرس؟ مقایسه‌ی صادقانه‌ی سرعت، امنیت، سئو، هزینه‌ی نگهداری و ویرایش محتوا، با نشانه‌هایی که می‌گویند کدام به کار شما می‌آید.",
+      h1: "**سایت اختصاصی یا وردپرس**؟ کدام برای کسب‌وکار شما بهتر است",
+      answer:
+        "سایت اختصاصی یا وردپرس؟ اگر وبلاگ یا سایت معرفی ساده می‌خواهید و بودجه محدود است، وردپرس انتخاب خوبی است. اگر مسیر فروش خاص، سرعت بالا، اتصال به سیستم‌های داخلی یا ظاهر متمایز لازم دارید، ساخت اختصاصی ارزشش را دارد.",
+      intro:
+        "تفاوت وردپرس و کدنویسی اختصاصی در این نیست که یکی «خوب» و دیگری «بد» است. یکی مجموعه‌ای آماده است که تنظیمش می‌کنید و دیگری چیزی که برای کار شما ساخته می‌شود.",
+      sections: [
+        s("compare", "مقایسه‌ی دو راه",
+          table("وردپرس در برابر ساخت اختصاصی", ["موضوع", "وردپرس", "اختصاصی"], [
+            ["زمان شروع", "سریع", "طولانی‌تر"],
+            ["سرعت سایت", "به قالب و افزونه‌ها وابسته است", "فقط کد لازم بارگذاری می‌شود"],
+            ["امنیت", "به‌روزرسانی مداوم هسته و افزونه‌ها لازم است", "اجزای بیرونی کمتر، ولی نگهداری همچنان لازم است"],
+            ["ویرایش محتوا", "پنل آشنا و آماده", "با یک سیستم مدیریت محتوا فراهم می‌شود"],
+            ["امکان تازه", "با افزونه، تا جایی که افزونه اجازه دهد", "همان‌طور که می‌خواهید ساخته می‌شود"],
+          ]),
+        ),
+        s("wordpress", "چه وقت وردپرس کافی است؟",
+          list(
+            "سایت معرفی یا وبلاگی که امکانات خاصی ندارد.",
+            "وقتی باید خیلی زود منتشر شوید و بازار را بسنجید.",
+            "وقتی کسی در تیم با وردپرس کار کرده و خودش نگهش می‌دارد.",
+          ),
+        ),
+        s("custom", "چه وقت سایت اختصاصی سود بیشتری دارد؟",
+          list(
+            "مشتری باید مسیری را طی کند که قالب‌ها ندارند: رزرو، محاسبه، پیکربندی محصول.",
+            "سایت باید به CRM، انبار یا اتوماسیون وصل شود.",
+            "کندی قالب روی موبایل به فروش آسیب می‌زند.",
+            "می‌خواهید ظاهر سایت شبیه صدها سایت دیگر نباشد.",
+          ),
+          note("اگر الان وردپرس دارید", "لازم نیست همه‌چیز را دور بریزید. اول مشخص کنید مشکل از قالب و افزونه است یا از خود پلتفرم. اگر مهاجرت کردید، ریدایرکت آدرس‌ها را فراموش نکنید."),
+        ),
+      ],
+      faq: [
+        q("طراحی سایت بدون قالب یعنی چه؟", "یعنی ظاهر و ساختار صفحه‌ها از صفر برای برند و محتوای شما طراحی و کدنویسی می‌شود، نه اینکه قالب آماده‌ای شخصی‌سازی شود."),
+        q("وردپرس برای سئو بد است؟", "نه. سایت وردپرسی مرتب می‌تواند رتبه‌ی خوبی بگیرد. مشکل معمولاً از قالب سنگین، افزونه‌های زیاد و محتوای ضعیف است."),
+        q("در سایت اختصاصی خودم می‌توانم متن‌ها را تغییر دهم؟", "بله، به شرطی که سیستم مدیریت محتوا جزو پروژه باشد. این را پیش از قرارداد بنویسید."),
+      ],
+      closing: "آدرس سایت فعلی یا ایده‌تان را بفرستید تا صادقانه بگوییم کدام راه مناسب است.",
+    },
+    en: {
+      metaTitle: "Custom website or WordPress? How to choose",
+      metaDescription:
+        "Custom website or WordPress: an honest comparison of speed, security, SEO, upkeep and content editing, with the signs that point to each choice.",
+      h1: "**Custom website or WordPress**: which suits your business?",
+      answer:
+        "For a simple brochure site or blog on a tight budget, WordPress is a good choice. If you need a particular sales path, high speed, links to internal systems or a distinct look, a custom build earns its cost.",
+      intro:
+        "The difference is not that one is good and the other bad. One is a ready kit you configure; the other is made for how you work.",
+      sections: [
+        s("compare", "The two routes side by side",
+          table("WordPress compared with a custom build", ["Topic", "WordPress", "Custom"], [
+            ["Time to start", "Fast", "Longer"],
+            ["Site speed", "Depends on theme and plugins", "Only the needed code loads"],
+            ["Security", "Core and plugins need constant updates", "Fewer outside parts, though upkeep is still needed"],
+            ["Editing content", "Familiar built-in panel", "Provided by a content management system"],
+            ["New features", "Plugins, as far as they allow", "Built the way you want"],
+          ]),
+        ),
+        s("wordpress", "When is WordPress enough?",
+          list(
+            "A brochure site or blog with no special features.",
+            "When you must launch very soon and test the market.",
+            "When someone on the team knows WordPress and will maintain it.",
+          ),
+        ),
+        s("custom", "When does a custom site pay off?",
+          list(
+            "Customers need a path themes lack: booking, calculation, product configuration.",
+            "The site must connect to a CRM, stock system or automation.",
+            "A slow theme on phones is hurting sales.",
+            "You do not want to look like hundreds of other sites.",
+          ),
+          note("If you already run WordPress", "You need not throw it all away. First find out whether the trouble is the theme and plugins or the platform itself. If you migrate, redirect the old addresses."),
+        ),
+      ],
+      faq: [
+        q("What does a website without a theme mean?", "Layout and structure are designed and coded from scratch for your brand and content instead of adapting a ready theme."),
+        q("Is WordPress bad for SEO?", "No. A tidy WordPress site can rank well. Trouble usually comes from heavy themes, many plugins and weak content."),
+        q("Can I edit text on a custom site myself?", "Yes, if a content management system is part of the project. Put that in writing before signing."),
+      ],
+      closing: "Send us your current site or idea and we will tell you honestly which route fits.",
+    },
+  },
+  {
+    ...batch3,
+    slug: "what-is-an-ai-agent",
+    author: "Sina Razi|سینا راضی",
+    category: "ai",
+    minutes: 5,
+    keyword: "ایجنت هوش مصنوعی چیست",
+    links: [
+      { href: "/services/ai-automation", en: "AI automation service", fa: "خدمت اتوماسیون هوش مصنوعی" },
+      { href: "/services/ai-automation/chatbot", en: "AI chatbot service", fa: "خدمت چت‌بات هوش مصنوعی" },
+      { href: "/blog/business-automation-cost", en: "What automation costs", fa: "هزینه‌ی اتوماسیون چقدر است؟" },
+    ],
+    fa: {
+      metaTitle: "ایجنت هوش مصنوعی چیست؟ فرق با چت‌بات",
+      metaDescription:
+        "ایجنت هوش مصنوعی چیست و چه فرقی با چت‌بات دارد؟ اجزای یک AI Agent، کاربردهایش در کسب‌وکار و مرزهایی که باید پیش از استفاده تعیین کنید.",
+      h1: "**ایجنت هوش مصنوعی چیست** و چه فرقی با چت‌بات دارد؟",
+      answer:
+        "ایجنت هوش مصنوعی چیست؟ برنامه‌ای که هدفی می‌گیرد، قدم‌ها را انتخاب می‌کند و با ابزارها کار انجام می‌دهد، مثلاً پیام را می‌خواند، CRM را جست‌وجو می‌کند و وقت جلسه پیشنهاد می‌دهد. چت‌بات بیشتر گفت‌وگو می‌کند؛ ایجنت اقدام هم می‌کند.",
+      intro:
+        "«AI Agent» یا عامل هوش مصنوعی این روزها زیاد شنیده می‌شود و گاهی هر چت‌باتی را ایجنت می‌نامند. دانستن تفاوت کمک می‌کند چیزی بخرید که واقعاً لازم دارید.",
+      sections: [
+        s("difference", "تفاوت ایجنت و چت‌بات",
+          table("چت‌بات، اتوماسیون و ایجنت", ["نوع", "کار اصلی", "وقتی مسیر روشن نیست"], [
+            ["چت‌بات", "پاسخ دادن به پرسش", "جواب می‌دهد یا به آدم می‌سپارد"],
+            ["اتوماسیون", "اجرای مسیر ثابت", "متوقف می‌شود یا خطا می‌دهد"],
+            ["ایجنت", "رسیدن به هدف با ابزارها", "قدم بعدی را انتخاب می‌کند"],
+          ]),
+        ),
+        s("parts", "یک ایجنت از چه ساخته می‌شود؟",
+          list(
+            "مدل زبانی که متن را می‌فهمد و تصمیم پیشنهاد می‌دهد.",
+            "ابزارها: جست‌وجو در داده، ثبت در CRM، ارسال پیام.",
+            "دستور و مرزها: چه کاری مجاز است و چه کاری نه.",
+            "حافظه یا تاریخچه‌ی همان گفت‌وگو و مشتری.",
+            "ثبت رویدادها تا بشود دید چرا کاری انجام شده است.",
+          ),
+        ),
+        s("uses", "کاربرد ایجنت در کسب‌وکار",
+          list(
+            "دسته‌بندی پیام‌های ورودی و تهیه‌ی پیش‌نویس پاسخ.",
+            "جمع کردن اطلاعات اولیه‌ی مشتری پیش از تماس فروشنده.",
+            "خلاصه کردن پرونده‌ها و گزارش روزانه.",
+            "جست‌وجو در اسناد داخلی و جواب دادن با ذکر منبع.",
+          ),
+        ),
+        s("limits", "کجا نباید تنها رهایش کرد؟",
+          p("مدل می‌تواند با اطمینان اشتباه بگوید. برای قرارداد، پرداخت، قیمت و هر کار برگشت‌ناپذیر، تأیید آدم را در مسیر نگه دارید. دسترسی ایجنت هم باید حداقلی باشد."),
+          note("آزمون ساده", "اگر می‌توانید مسیر کار را کامل روی کاغذ بنویسید، اتوماسیون ثابت ارزان‌تر و قابل‌اعتمادتر است. ایجنت برای جایی است که ورودی‌ها متنوع‌اند."),
+        ),
+      ],
+      faq: [
+        q("ایجنت هوش مصنوعی فارسی می‌فهمد؟", "مدل‌های امروزی فارسی را تا حد خوبی می‌فهمند، ولی باید با پیام‌های واقعی مشتریان خودتان آزمایش شود."),
+        q("برای ساخت ایجنت داده‌ی زیادی لازم است؟", "معمولاً نه. اطلاعات درست و مرتب درباره‌ی محصول، قوانین و چند نمونه‌ی پاسخ برای شروع کافی است."),
+        q("ایجنت جای کارمند را می‌گیرد؟", "بخشی از کار تکراری را برمی‌دارد. قضاوت، مذاکره و مسئولیت همچنان با آدم است."),
+      ],
+      closing: "بگویید کدام کار تیم‌تان پر از متن و تکرار است تا بررسی کنیم ایجنت لازم دارد یا اتوماسیون ساده.",
+    },
+    en: {
+      metaTitle: "What is an AI agent? Agents vs chatbots",
+      metaDescription:
+        "What an AI agent is, how it differs from a chatbot, what it is made of, where a business can use one and the limits to set before you do.",
+      h1: "What is an **AI agent**, and how is it different from a chatbot?",
+      answer:
+        "An AI agent is a program that takes a goal, chooses the steps and uses tools to act, for example reading a message, searching the CRM and proposing a meeting time. A chatbot mainly talks; an agent also acts.",
+      intro:
+        "The term is everywhere and some chatbots are sold as agents. Knowing the difference helps you buy what you actually need.",
+      sections: [
+        s("difference", "Agent, chatbot and automation",
+          table("Three kinds of system", ["Kind", "Main job", "When the path is unclear"], [
+            ["Chatbot", "Answering questions", "Replies or hands over"],
+            ["Automation", "Running a fixed path", "Stops or raises an error"],
+            ["Agent", "Reaching a goal with tools", "Chooses the next step"],
+          ]),
+        ),
+        s("parts", "What is an agent made of?",
+          list(
+            "A language model that reads text and proposes decisions.",
+            "Tools: searching data, writing to the CRM, sending messages.",
+            "Instructions and limits on what it may and may not do.",
+            "Memory of the conversation and the customer.",
+            "Logs, so you can see why something was done.",
+          ),
+        ),
+        s("uses", "Where businesses use agents",
+          list(
+            "Sorting incoming messages and drafting replies.",
+            "Collecting a lead's basics before a salesperson calls.",
+            "Summarising records and producing a daily report.",
+            "Searching internal documents and answering with the source.",
+          ),
+        ),
+        s("limits", "Where it should not work alone",
+          p("A model can be confidently wrong. For contracts, payments, prices and anything irreversible, keep a person's approval in the path, and give the agent the least access it needs."),
+          note("A simple test", "If you can write the whole path on paper, fixed automation is cheaper and more reliable. An agent is for varied input."),
+        ),
+      ],
+      faq: [
+        q("Do AI agents understand Persian?", "Current models handle Persian reasonably well, but test them on your own customers' real messages."),
+        q("Do you need a lot of data to build one?", "Usually not. Accurate, tidy information about products and rules plus a few sample answers is enough to start."),
+        q("Will an agent replace staff?", "It takes over part of the repetitive work. Judgement, negotiation and responsibility stay with people."),
+      ],
+      closing: "Tell us which job is full of text and repetition and we will see whether it needs an agent or plain automation.",
+    },
+  },
+  {
+    ...batch3,
+    slug: "how-to-choose-a-web-agency",
+    author: "Hafez Modirrousta|حافظ مدیرروستا",
+    category: "web",
+    minutes: 5,
+    keyword: "انتخاب شرکت طراحی سایت",
+    links: [
+      { href: "/services/website-design", en: "Website design service", fa: "خدمت طراحی سایت" },
+      { href: "/work", en: "Our work", fa: "نمونه‌کارها" },
+      { href: "/contact", en: "Ask us the nine questions", fa: "این سؤال‌ها را از ما بپرسید" },
+    ],
+    fa: {
+      metaTitle: "انتخاب شرکت طراحی سایت: ۹ سؤال مهم",
+      metaDescription:
+        "انتخاب شرکت طراحی سایت پیش از امضای قرارداد: ۹ سؤال درباره‌ی نمونه‌کار، مالکیت کد و دامنه، سئو، قیمت، زمان تحویل و پشتیبانی که باید بپرسید.",
+      h1: "**انتخاب شرکت طراحی سایت**: ۹ سؤالی که پیش از قرارداد باید بپرسید",
+      answer:
+        "برای انتخاب شرکت طراحی سایت به‌جای ادعای «بهترین»، پاسخ روشن به مالکیت، محدوده‌ی کار، زمان، قیمت و پشتیبانی را ملاک بگذارید. نمونه‌کارها را خودتان روی موبایل باز کنید و همه‌چیز را مکتوب بگیرید.",
+      intro:
+        "بیشتر اختلاف‌ها بعد از شروع کار از چیزهایی است که هیچ‌کس نپرسیده بود. این ۹ سؤال را از هر گزینه، از جمله خود ما، بپرسید.",
+      sections: [
+        s("questions", "۹ سؤال پیش از امضا",
+          steps(
+            "کدام سایت‌ها را ساخته‌اید و الان کدامشان فعال است؟",
+            "چه کسانی واقعاً روی پروژه‌ی من کار می‌کنند؟",
+            "سایت با قالب آماده ساخته می‌شود یا اختصاصی؟",
+            "دامنه، هاست، کد و حساب‌ها به نام چه کسی ثبت می‌شوند؟",
+            "دقیقاً چه چیزی در قیمت هست و چه چیزی نیست؟",
+            "زمان تحویل هر مرحله چیست و من چه چیزی باید آماده کنم؟",
+            "برای سئو از ابتدا چه کاری انجام می‌دهید؟",
+            "خودم چطور متن و محصول را تغییر می‌دهم؟",
+            "پس از تحویل، خطاها و تغییرها چطور رسیدگی می‌شوند؟",
+          ),
+        ),
+        s("answers", "پاسخ خوب چه شکلی است؟",
+          table("نشانه‌ها", ["نشانه‌ی خوب", "زنگ خطر"], [
+            ["نمونه‌ی زنده که می‌توانید باز کنید", "فقط تصویر، بدون آدرس"],
+            ["مالکیت به نام شما", "دامنه به نام پیمانکار"],
+            ["محدوده و قیمت مکتوب", "«حالا شروع کنیم، بعد می‌گوییم»"],
+            ["توضیح کارهای سئوی فنی", "تضمین رتبه‌ی اول گوگل"],
+          ]),
+          note("درباره‌ی تضمین رتبه", "هیچ‌کس رتبه‌ی گوگل را در اختیار ندارد. آنچه می‌شود تعهد داد کیفیت فنی، ساختار و محتوا است."),
+        ),
+        s("contract", "در قرارداد چه بنویسیم؟",
+          list(
+            "فهرست صفحه‌ها و امکانات.",
+            "مراحل، زمان‌ها و معیار تأیید هر مرحله.",
+            "مالکیت کد، طرح، دامنه و داده.",
+            "شرایط تغییر درخواست‌ها و پشتیبانی پس از تحویل.",
+          ),
+        ),
+      ],
+      faq: [
+        q("بهترین شرکت طراحی سایت کدام است؟", "پاسخ یکسانی برای همه ندارد. شرکتی مناسب است که کارهای مشابه نیاز شما را ساخته و شرایطش را روشن می‌نویسد."),
+        q("طراح سایت آزادکار بهتر است یا شرکت؟", "برای کار کوچک، فرد ماهر کافی است. وقتی طراحی، برنامه‌نویسی، سئو و پشتیبانی با هم لازم است، تیم ریسک کمتری دارد."),
+        q("ارزان‌ترین پیشنهاد را بپذیرم؟", "اول محدوده‌ها را کنار هم بگذارید. پیشنهاد ارزان‌تر گاهی انتقال سئو، آموزش یا پشتیبانی را ندارد."),
+      ],
+      closing: "این ۹ سؤال را از ما هم بپرسید؛ پاسخ‌ها را مکتوب می‌دهیم.",
+    },
+    en: {
+      metaTitle: "How to choose a web agency: 9 questions",
+      metaDescription:
+        "Choosing a website design company: nine questions on past work, ownership of code and domain, SEO, price, timing and support to ask before signing.",
+      h1: "**How to choose a web agency**: nine questions before you sign",
+      answer:
+        "Ignore claims of being the best and judge the clarity of answers on ownership, scope, timing, price and support. Open past work on your own phone and get everything in writing.",
+      intro:
+        "Most disputes come from things nobody asked. Put these nine questions to every option, including us.",
+      sections: [
+        s("questions", "Nine questions before signing",
+          steps(
+            "Which sites have you built, and which are live today?",
+            "Who will actually work on my project?",
+            "Is it built on a ready theme or made to order?",
+            "In whose name are the domain, hosting, code and accounts registered?",
+            "What exactly is in the price, and what is not?",
+            "When is each stage due, and what must I prepare?",
+            "What do you do for SEO from the start?",
+            "How will I change text and products myself?",
+            "After launch, how are bugs and changes handled?",
+          ),
+        ),
+        s("answers", "What a good answer looks like",
+          table("Signals", ["Good sign", "Warning"], [
+            ["Live examples you can open", "Pictures only, no address"],
+            ["Ownership in your name", "Domain held by the supplier"],
+            ["Written scope and price", "Start now, details later"],
+            ["Explains technical SEO work", "Guarantees first place on Google"],
+          ]),
+          note("On ranking guarantees", "Nobody controls Google's ranking. What can be promised is technical quality, structure and content."),
+        ),
+        s("contract", "What to put in the contract",
+          list(
+            "The list of pages and features.",
+            "Stages, dates and what counts as approval.",
+            "Ownership of code, design, domain and data.",
+            "How change requests and support work after handover.",
+          ),
+        ),
+      ],
+      faq: [
+        q("Which is the best web design company?", "There is no single answer. The right one has built things like yours and writes its terms clearly."),
+        q("Freelancer or agency?", "A skilled individual is enough for small work. When design, development, SEO and support are all needed, a team carries less risk."),
+        q("Should I take the cheapest offer?", "Compare scopes first. A cheaper offer sometimes leaves out SEO migration, training or support."),
+      ],
+      closing: "Ask us these nine questions too; we will answer in writing.",
+    },
+  },
+  {
+    ...batch3,
+    slug: "what-is-n8n",
+    author: "Iman Niknam|ایمان نیک‌نام",
+    category: "ai",
+    minutes: 4,
+    keyword: "n8n چیست",
+    links: [
+      { href: "/services/ai-automation/n8n", en: "n8n automation service", fa: "خدمت اتوماسیون n8n" },
+      { href: "/work/ai-real-estate-os", en: "Case study built on n8n", fa: "نمونه‌کار ساخته‌شده با n8n" },
+      { href: "/guides/lead-follow-up-automation-n8n", en: "Guide: lead follow-up with n8n", fa: "راهنما: پیگیری لید با n8n" },
+    ],
+    fa: {
+      metaTitle: "n8n چیست؟ راهنمای ساده برای مدیران",
+      metaDescription:
+        "n8n چیست و به چه کار می‌آید؟ توضیح ساده‌ی گردش‌کار، کاربردهای n8n در فروش و پشتیبانی، تفاوتش با Zapier و Make و چیزهایی که پیش از شروع بدانید.",
+      h1: "**n8n چیست**؟ راهنمای ساده برای مدیران و صاحبان کسب‌وکار",
+      answer:
+        "n8n چیست؟ ابزاری برای ساخت گردش‌کار خودکار است که برنامه‌های مختلف را به هم وصل می‌کند: اتفاقی در یکی می‌افتد و کارهای بعدی در بقیه خودکار انجام می‌شود. می‌توان آن را روی سرور خودتان نصب کرد.",
+      intro:
+        "لازم نیست برنامه‌نویس باشید تا بفهمید n8n به درد کارتان می‌خورد یا نه. کافی است بدانید چه کارهایی هر روز بین دو ابزار با دست منتقل می‌شوند.",
+      sections: [
+        s("how", "گردش‌کار در n8n چطور است؟",
+          p("هر گردش‌کار زنجیره‌ای از گره‌هاست. گره اول منتظر رویداد می‌ماند و گره‌های بعدی داده را می‌خوانند، تغییر می‌دهند و به جای دیگری می‌فرستند."),
+          steps("فرم سایت پر می‌شود.", "اطلاعات در CRM ثبت می‌شود.", "به مسئول فروش پیام می‌رود.", "اگر پیگیری ثبت نشود، فردا یادآوری فرستاده می‌شود."),
+        ),
+        s("compare", "n8n در برابر Zapier و Make",
+          table("مقایسه‌ی کلی", ["ابزار", "نصب روی سرور خودتان", "مناسب برای"], [
+            ["n8n", "دارد", "مسیرهای پیچیده و کنترل بر داده"],
+            ["Zapier", "ندارد", "اتصال‌های ساده و سریع"],
+            ["Make", "ندارد", "سناریوهای تصویری با منطق متوسط"],
+          ]),
+        ),
+        s("before", "پیش از شروع بدانید",
+          list(
+            "نصب روی سرور خودتان یعنی به‌روزرسانی و پشتیبان‌گیری هم با شماست.",
+            "هر مسیر باید برای خطا برنامه داشته باشد تا بی‌صدا از کار نیفتد.",
+            "کلیدها و دسترسی‌ها باید امن نگه‌داری شوند.",
+            "مستند کوتاهی بنویسید تا سیستم به یک نفر وابسته نماند.",
+          ),
+          note("نمونه‌ی واقعی", "سیستم فروش املاکی که ساخته‌ایم روی n8n کار می‌کند و جزئیاتش در صفحه‌ی نمونه‌کار آمده است."),
+        ),
+      ],
+      faq: [
+        q("آموزش n8n سخت است؟", "مسیرهای ساده را می‌شود در چند روز یاد گرفت. مدیریت خطا، امنیت و مسیرهای بزرگ تجربه می‌خواهد."),
+        q("n8n رایگان است؟", "کد آن در دسترس است و نصب روی سرور خودتان برای استفاده‌ی داخلی معمولاً اشتراک ندارد؛ شرایط مجوز را پیش از استفاده بخوانید."),
+        q("n8n بدون اینترنت خارجی کار می‌کند؟", "خود ابزار روی سرور داخلی اجرا می‌شود، ولی اتصال به سرویس‌های خارجی به دسترسی همان سرویس‌ها نیاز دارد."),
+      ],
+      closing: "یک کار تکراری بین دو ابزار را برایمان بنویسید تا بگوییم n8n برایش مناسب است یا نه.",
+    },
+    en: {
+      metaTitle: "What is n8n? A plain guide for owners",
+      metaDescription:
+        "What n8n is and what it does: workflows in plain terms, uses in sales and support, how it compares with Zapier and Make, and what to know first.",
+      h1: "**What is n8n**? A plain guide for business owners",
+      answer:
+        "n8n is a tool for building automated workflows that connect different apps: something happens in one and the next steps run in the others. It can be installed on your own server.",
+      intro:
+        "You do not need to be a developer to tell whether n8n suits you. Just list what gets copied by hand between two tools each day.",
+      sections: [
+        s("how", "What does a workflow look like?",
+          p("A workflow is a chain of nodes. The first waits for an event and the rest read, change and send the data elsewhere."),
+          steps("A website form is submitted.", "The details are saved in the CRM.", "The salesperson gets a message.", "If no follow-up is logged, a reminder goes out next day."),
+        ),
+        s("compare", "n8n, Zapier and Make",
+          table("A broad comparison", ["Tool", "Self-hosting", "Good for"], [
+            ["n8n", "Yes", "Complex paths and control over data"],
+            ["Zapier", "No", "Quick, simple connections"],
+            ["Make", "No", "Visual scenarios with moderate logic"],
+          ]),
+        ),
+        s("before", "Know this before starting",
+          list(
+            "Self-hosting means updates and backups are yours too.",
+            "Every path needs an error plan so it does not fail silently.",
+            "Keys and access rights must be stored safely.",
+            "Write a short document so the system does not depend on one person.",
+          ),
+          note("A real example", "The real-estate sales system we built runs on n8n; the case study has the details."),
+        ),
+      ],
+      faq: [
+        q("Is n8n hard to learn?", "Simple paths take a few days. Error handling, security and large flows take experience."),
+        q("Is n8n free?", "Its source is available and self-hosting for internal use usually has no subscription; read the licence terms first."),
+        q("Does n8n work without international internet?", "The tool runs on a local server, but connections to foreign services still need access to them."),
+      ],
+      closing: "Describe one repetitive job between two tools and we will tell you whether n8n fits it.",
+    },
+  },
+);
