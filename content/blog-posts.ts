@@ -1301,7 +1301,7 @@ planPosts.push(
   {
     ...batch4,
     slug: "sales-follow-up-automation",
-    author: "Hafez Modirrousta|حافظ مدیرروستا",
+    author: "Darya Banihashemi|دریا بنی‌هاشمی",
     category: "growth",
     minutes: 3,
     keyword: "اتوماسیون فروش",
@@ -1368,7 +1368,7 @@ planPosts.push(
   {
     ...batch4,
     slug: "website-conversion-rate",
-    author: "Darya Banihashemi|دریا بنی‌هاشمی",
+    author: "Amirhossein Bazdar|امیرحسین بازدار",
     category: "growth",
     minutes: 3,
     keyword: "نرخ تبدیل سایت",
