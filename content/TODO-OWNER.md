@@ -49,7 +49,7 @@ See `content/STRATEGY.md` for the full reasoning.
   - Screenshots are in `public/work/`. The home page shows the top three as small cards; `/work` and each case study show the full detail.
   - Copy describes only what is visible on each live site. No results or quotes.
 - **Team:** four members, shown as name → role → skills → education. Iman and Sina are co-founders; Amirhossein Bazdar is CTO and Hafez Modirrousta is CMO. All four are Sharif students.
-- **Instagram:** https://www.instagram.com/bellona.ai appears in the footer and menu, and in schema.org `sameAs`.
+- **Instagram:** https://www.instagram.com/bellona_ai appears in the footer and menu, and in schema.org `sameAs`.
 - **3D Lead → Revenue machine** (`agentic-factory-3d`): in the "From lead to revenue" section, in brand colours, lazy-loaded.
 
 **Still open**

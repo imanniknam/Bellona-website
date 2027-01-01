@@ -3,6 +3,7 @@ import type { Answer } from "../spokes";
 import type { Locale } from "../types";
 import { projects } from "../work";
 import { mergeMore, pageExtra } from "./hubs-extra";
+import { trim } from "./trim";
 
 /**
  * Extra questions for the top-level pages (SEO-GUIDELINE D11, D12), keyed by locale-less path.
@@ -301,4 +302,4 @@ const base: More = {
   },
 };
 
-export const more: More = mergeMore(base, pageExtra);
+export const more: More = trim(mergeMore(base, pageExtra), 3);

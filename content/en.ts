@@ -91,7 +91,7 @@ export const en: Dict = {
       emailLabel: "Email",
       partner: "All-in-one digital agency",
       // TODO(owner): add a quick chat channel (Telegram or WhatsApp), and a phone number and address if you want them public (SEO-GUIDELINE B9).
-      social: [{ label: "Instagram", href: "https://www.instagram.com/bellona.ai" }],
+      social: [{ label: "Instagram", href: "https://www.instagram.com/bellona_ai" }],
     },
     email: "bellona.ai.team@gmail.com",
     // TODO(owner): a domain email such as hello@bellonaagency.com instead of the Gmail address (here and in every schema node).
@@ -146,7 +146,7 @@ export const en: Dict = {
     tagline: "BELLONA AGENCY · BUILD · AUTOMATE · GROW",
     // TODO(owner): confirm this H1 (SEO-GUIDELINE B2); it is the English equivalent of the Persian one.
     title: "Custom website design that brings customers. **A system that keeps them.**",
-    sub: "Bellona is a website design agency and AI automation studio. We design and hand-code your custom website or platform, connect it to AI so no message goes unanswered, and grow the traffic behind it.",
+    sub: "Bellona is a website design agency and AI automation studio.",
     primary: "Get a free growth audit",
     secondary: "See our work",
     projectsLabel: "projects shipped",
@@ -160,27 +160,27 @@ export const en: Dict = {
   system: {
     eyebrow: "OUR CORE OFFER",
     title: "One system. **Three layers.**",
-    sub: "Most businesses buy a website from one shop, automation from another and ads from a third, and nobody owns the result. We build all three as one system, so every visitor has a path to becoming a customer.",
+    sub: "Website, automation and marketing from one team.",
     layers: [
       {
         pillar: "web",
         stage: "BUILD",
         title: "A website that sells",
-        text: "Custom-designed and hand-coded, not a template. Fast on any phone, clear about what you offer, and built around one action: getting in touch.",
+        text: "Custom, no templates, fast on phones.",
         proof: "Codechee, Konjed, Nira",
       },
       {
         pillar: "ai",
         stage: "AUTOMATE",
         title: "Every lead answered and followed up",
-        text: "AI agents and n8n workflows reply in seconds, qualify the lead, log it in your CRM and follow up until there is an answer. Day and night.",
+        text: "Replies, CRM entry and follow-up, automated.",
         proof: `${workflows} workflows run a real-estate sales operation`,
       },
       {
         pillar: "growth",
         stage: "GROW",
         title: "Traffic that keeps coming",
-        text: "SEO, content and campaigns that bring the right people in, with one simple report that shows which channel actually sells.",
+        text: "SEO, content and campaigns, with a plain report.",
         proof: "SEO-ready from the first line of code",
       },
     ],
@@ -190,7 +190,7 @@ export const en: Dict = {
   offers: {
     eyebrow: "OFFERS",
     title: "Start where **it hurts most.**",
-    sub: "Four clear ways in. Every one starts with a free audit and a fixed quote in writing, before you pay anything.",
+    sub: "A fixed quote before you pay anything.",
     timelineLabel: "Timeline",
     priceLabel: "Price",
     includesLabel: "What you get",
@@ -320,7 +320,7 @@ export const en: Dict = {
   pillars: {
     eyebrow: "WHAT WE DO",
     title: "Build. Automate. **Grow.**",
-    sub: "Everything your business needs from one team. None of the chaos of five agencies.",
+    sub: "What you need, from one team.",
     cardCta: "Explore",
     items: [
       {
@@ -331,7 +331,7 @@ export const en: Dict = {
         stage: "BUILD",
         icon: "cube",
         title: "Website design",
-        line: "Sites that look sharp, load fast and turn visitors into leads.",
+        line: "Fast sites that turn visitors into leads.",
         chips: ["UI/UX", "Landing pages", "CMS", "Conversion design"],
         page: {
           metaTitle: "Custom website design: corporate and e-commerce",
@@ -339,7 +339,7 @@ export const en: Dict = {
             "Website design agency: corporate sites, online stores and landing pages, hand-coded without templates, fast and SEO-ready. Free audit, fixed quote.",
           h1: "Custom, **bilingual** website design",
           tagline: "Websites that **turn visitors into leads.**",
-          sub: "Fast, clear, on-brand sites designed around one job: getting the right people to take the next step.",
+          sub: "Fast, clear website design with one job: getting clients to contact you.",
           includedTitle: "What's included",
           included: [
             { title: "UI/UX design", text: "User flows, wireframes and interface design." },
@@ -370,7 +370,7 @@ export const en: Dict = {
         stage: "BUILD",
         icon: "code",
         title: "Full-stack & product development",
-        line: "Web apps, dashboards and internal tools, from database to interface, taken from MVP to launch.",
+        line: "Web apps, dashboards and internal tools.",
         chips: ["Web apps", "MVP & launch", "Dashboards", "APIs & integrations", "Maintenance"],
         page: {
           metaTitle: "Web app development: MVP and custom dashboards",
@@ -378,7 +378,7 @@ export const en: Dict = {
             "Web app development, digital products, dashboards, internal tools, APIs and integrations, built, launched and maintained by one team.",
           h1: "**Web app development** and digital products",
           tagline: "Software built **around how you actually work.**",
-          sub: "Web apps, digital products, dashboards and internal tools, from database to interface, plus the APIs and integrations that connect them to everything else. We take products from first version to launch, and keep them running.",
+          sub: "Web app development, dashboards and internal tools, from first version to launch.",
           includedTitle: "What's included",
           included: [
             { title: "Web apps", text: "Customer-facing products and portals." },
@@ -404,7 +404,7 @@ export const en: Dict = {
         stage: "AUTOMATE",
         icon: "cycle",
         title: "AI agents & automation",
-        line: "Agents, workflows and integrations that qualify leads, sync your CRM and run operations 24/7.",
+        line: "Agents and workflows that take over repetitive work.",
         chips: ["AI agents", "Workflow automation", "Integrations", "CRM automation"],
         page: {
           metaTitle: "Business AI automation, agents and n8n",
@@ -412,39 +412,39 @@ export const en: Dict = {
             "AI automation: AI agents, process and CRM automation, automatic lead follow-up and smart customer support with n8n, running around the clock.",
           h1: "Business **AI automation** with agents",
           tagline: "AI systems that work **while you sleep.**",
-          sub: "Agents and workflows that qualify leads, sync your CRM, answer customers and run operations around the clock.",
+          sub: "AI automation for replies, follow-up and CRM updates.",
           includedTitle: "Six capabilities, **one system.**",
           included: [
             {
               title: "AI Agents",
-              text: "Autonomous digital workers that handle repetitive tasks, outreach, and decision-making around the clock.",
+              text: "Messages and repetitive tasks.",
             },
             {
               title: "Workflow Automation",
-              text: "End-to-end process automation connecting your tools, teams, and data flows without manual handoffs.",
+              text: "From incoming data to the last action.",
             },
             {
               title: "Lead Generation Systems",
-              text: "Automated prospecting, enrichment, and qualification pipelines that deliver sales-ready leads daily.",
+              text: "Finding and qualifying leads.",
             },
             {
               title: "AI Customer Support",
-              text: "Intelligent chat and voice systems that resolve inquiries instantly and escalate only when needed.",
+              text: "Quick answers; hard cases go to your team.",
             },
             {
               title: "CRM Automation",
-              text: "Sales pipelines, follow-ups, and deal tracking automated so your team focuses on closing.",
+              text: "Deal follow-ups and reminders.",
             },
             {
               title: "Custom Integrations",
-              text: "Bespoke API bridges and middleware that unify your entire business stack into one intelligent system.",
+              text: "Your tools in one flow.",
             },
           ],
           deliverTitle: "How we deliver",
           deliver: ["Audit", "Design", "Build", "Deploy", "Optimize"],
           connectsTitle: "Connects with",
           connects:
-            "Agents read from your website forms and product data, write to your CRM, and hand marketing a clean, qualified pipeline.",
+            "Agents read your forms and write to your CRM.",
           faq: [
             {
               q: "What return can I expect?",
@@ -461,7 +461,7 @@ export const en: Dict = {
         stage: "GROW",
         icon: "chart",
         title: "Marketing & growth",
-        line: "Campaigns, SEO and content, and lead-generation systems that bring the right clients in.",
+        line: "Campaigns, SEO, content and lead generation.",
         chips: ["Campaigns", "SEO & content", "Lead generation"],
         page: {
           metaTitle: "SEO, content and lead generation: growth system",
@@ -469,7 +469,7 @@ export const en: Dict = {
             "Website SEO, content production, campaigns and a lead-generation system that brings the right customers and hands them to sales.",
           h1: "Lead generation **and growth** systems",
           tagline: "A pipeline that **doesn't depend on luck.**",
-          sub: "Campaigns, SEO and content, and lead-generation systems that bring the right clients in, and hand them straight to your sales process.",
+          sub: "Lead generation through campaigns, SEO and content.",
           includedTitle: "What's included",
           included: [
             { title: "Campaigns", text: "Paid and organic, planned around one goal." },
@@ -484,7 +484,7 @@ export const en: Dict = {
           deliver: ["Research", "Plan", "Launch", "Measure", "Improve"],
           connectsTitle: "Connects with",
           connects:
-            "Leads land on a website built to convert and get followed up by AI agents automatically, so nothing goes cold.",
+            "Website visitors are followed up automatically.",
           faq: [],
         },
       },
@@ -496,7 +496,7 @@ export const en: Dict = {
         stage: "GROW",
         icon: "compass",
         title: "Business development",
-        line: "Research, go-to-market and sales systems that turn “we should grow” into a plan.",
+        line: "Research, go-to-market and sales.",
         chips: ["Market research", "Go-to-market", "Sales & CRM", "Partnerships"],
         page: {
           metaTitle: "Business development, CRM setup and market entry",
@@ -504,7 +504,7 @@ export const en: Dict = {
             "Business development: market and competitor research, go-to-market planning, sales process and CRM setup, partnerships and growth strategy.",
           h1: "Business development, **from plan to CRM**",
           tagline: "Growth, **with a plan behind it.**",
-          sub: "Market and competitor research, go-to-market planning, sales process and CRM setup, partnerships, and the strategy that ties them together.",
+          sub: "Business development: market research, go-to-market and sales process.",
           includedTitle: "What's included",
           included: [
             { title: "Market & competitor research", text: "Who's out there, and where the gap is." },
@@ -517,7 +517,7 @@ export const en: Dict = {
           deliver: ["Research", "Strategy", "Set up", "Launch", "Review"],
           connectsTitle: "Connects with",
           connects:
-            "The plan decides what we design, build, automate and market, so every pillar works toward the same number.",
+            "The plan sets the direction for the rest.",
           faq: [
           ],
         },
@@ -535,7 +535,7 @@ export const en: Dict = {
   journey: {
     eyebrow: "YOUR COMPLETE PARTNER",
     title: "One team, **from idea to growth.**",
-    sub: "No more juggling a designer, a dev shop, an automation freelancer and a marketing agency. One team, one plan, end to end.",
+    sub: "One team, one plan, end to end.",
     steps: [
       {
         title: "Strategy",
@@ -762,7 +762,7 @@ export const en: Dict = {
     eyebrow: "WHO BUILDS IT",
     title: "Engineers, **not account managers.**",
     // TODO(owner): add the city here if you want it stated (not written until confirmed).
-    sub: "Bellona Agency is a website design and AI automation team of engineers from Sharif University of Technology, and small on purpose: you talk directly to the people who design, code and automate your system, so decisions take hours, not weeks.",
+    sub: "A small website design and automation team from Sharif University of Technology. You talk to the builders.",
     skillsLabel: "Skills",
     educationLabel: "Education",
     members: [
@@ -821,15 +821,15 @@ export const en: Dict = {
     items: [
       {
         q: "How is a project priced?",
-        a: "It depends on scope, so we don't publish a price list that would be wrong for you. After the free audit you get a fixed quote in writing, and you only pay for the agreed scope.",
+        a: "It depends on scope. After the free audit you get a fixed quote in writing.",
       },
       {
         q: "How long does it take?",
-        a: `An automation sprint goes live in ${sprint} weeks, simple automations in days. Website and platform timelines depend on scope; you get a firm date in your quote.`,
+        a: `An automation sprint is ${sprint} weeks. Website dates are in your quote.`,
       },
       {
         q: "We already have a website. Can you work with it?",
-        a: "Yes. We can connect automation to your current site first, or rebuild it step by step while it keeps running.",
+        a: "Yes, without taking your current site down.",
       },
       {
         q: "Who owns the code and accounts?",
@@ -849,7 +849,7 @@ export const en: Dict = {
   contact: {
     eyebrow: "LET'S TALK",
     title: "Ready when\n**you are.**",
-    sub: "Tell us where it hurts. You get a free 30-minute growth audit and, if it fits, a fixed quote.",
+    sub: "Book a free 30-minute growth audit.",
     bookAlt: "Prefer to pick a time?",
     emailAlt: "Or email",
     form: {
@@ -927,7 +927,7 @@ export const en: Dict = {
       faq: "Questions",
       otherPillars: "The other pillars",
       ctaTitle: "Let's build **yours.**",
-      ctaSub: "Tell us where it hurts. We'll come back with a plan.",
+      ctaSub: "Book a free 30-minute growth audit.",
       work: "Projects in this service",
       workAll: "All projects",
     },
@@ -1054,7 +1054,7 @@ export const en: Dict = {
     contact: {
       eyebrow: "CONTACT",
       h1: "Contact **Bellona Agency** and book a free audit",
-      sub: "Tell us where it hurts. Send a request or book a 30-minute free call. No full plan needed; that's what the call is for.",
+      sub: "Book a free 30-minute growth audit.",
       nextTitle: "What happens next",
     },
     legal: {

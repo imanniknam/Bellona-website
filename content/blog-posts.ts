@@ -1114,3 +1114,400 @@ planPosts.push(
     },
   },
 );
+
+/** Content plan rows 4, 7, 8, 9, 10 and 12, kept short. Only facts already on the site. */
+const batch4 = { status: "published" as const, published: "2027-01-01", updated: "2027-01-01" };
+
+planPosts.push(
+  {
+    ...batch4,
+    slug: "real-estate-automation-case-study",
+    author: "Iman Niknam|ایمان نیک‌نام",
+    category: "ai",
+    minutes: 3,
+    keyword: "اتوماسیون املاک",
+    links: [
+      { href: "/work/ai-real-estate-os", en: "The case study", fa: "صفحه‌ی نمونه‌کار" },
+      { href: "/services/ai-automation/n8n", en: "n8n automation service", fa: "خدمت اتوماسیون n8n" },
+      { href: "/industries/real-estate", en: "Real estate", fa: "صنعت املاک" },
+    ],
+    fa: {
+      metaTitle: "اتوماسیون املاک با ۱۲ گردش‌کار n8n",
+      metaDescription:
+        "اتوماسیون املاک در عمل: سیستمی با ۱۲ گردش‌کار n8n و یک CRM با ۷ جدول که برای kharazie.at ساختیم؛ از پیدا کردن سرمایه‌گذار تا پیگیری و سند.",
+      h1: "**اتوماسیون املاک**: ۱۲ گردش‌کار n8n در یک سیستم فروش",
+      answer:
+        "اتوماسیون املاک یعنی پیدا کردن، پیگیری و سندسازی به‌جای دست، روی یک سیستم انجام شود. برای kharazie.at این کار را با ۱۲ گردش‌کار n8n و یک CRM ساختیم.",
+      intro: "فروش پروژه به سرمایه‌گذار هر روز تکرار می‌شود: پیدا کردن، ارزیابی، نوشتن، پیگیری و آماده کردن سند.",
+      sections: [
+        s("built", "چه چیزی ساخته شد؟",
+          list(
+            "۱۲ گردش‌کار n8n، از مدیریت یک‌جای خطا تا گزارش روزانه.",
+            "CRM با ۷ جدول در Baserow برای پروژه، مخاطب، کمپین، تعامل، وظیفه و سند.",
+            "نوشتن پیام با کمک Claude و ارسال و دریافت با ایمیل.",
+            "اسناد در Google Drive، همراه مستند پشتیبان‌گیری و امنیت.",
+          ),
+        ),
+        s("lessons", "اگر شما هم می‌خواهید",
+          steps("کل مسیر فروش را روی کاغذ بنویسید.", "داده را یک‌جا جمع کنید.", "اول خطا و گزارش را بسازید، بعد بقیه را."),
+        ),
+      ],
+      faq: [
+        q("برای آژانس املاک کوچک هم لازم است؟", "نه همه‌ی آن. از پرتکرارترین کار، معمولاً پیگیری، شروع کنید."),
+        q("باید CRM فعلی را کنار بگذاریم؟", "نه لزوماً. اگر راه اتصال داشته باشد، اتوماسیون روی همان ساخته می‌شود."),
+      ],
+      closing: "مسیر فروشتان را برایمان بنویسید.",
+    },
+    en: {
+      metaTitle: "Real estate automation with 12 n8n flows",
+      metaDescription:
+        "Real estate automation in practice: 12 n8n workflows and a 7-table CRM built for kharazie.at, from finding investors to follow-up and documents.",
+      h1: "**Real estate automation**: 12 n8n workflows in one sales system",
+      answer:
+        "Real estate automation means prospecting, follow-up and paperwork run on a system instead of by hand. For kharazie.at we built it with 12 n8n workflows and a CRM.",
+      intro: "Selling projects to investors repeats daily: find, qualify, write, follow up, prepare documents.",
+      sections: [
+        s("built", "What was built?",
+          list(
+            "12 n8n workflows, from central error handling to a daily digest.",
+            "A 7-table Baserow CRM for projects, contacts, campaigns, interactions, tasks and documents.",
+            "Claude-assisted messages sent and received by email.",
+            "Documents in Google Drive, with backup and security notes.",
+          ),
+        ),
+        s("lessons", "If you want the same",
+          steps("Write the whole sales path on paper.", "Put the data in one place.", "Build error handling and reporting first."),
+        ),
+      ],
+      faq: [
+        q("Does a small agency need all this?", "Not all of it. Start with the job you repeat most, usually follow-up."),
+        q("Must we replace our CRM?", "Not necessarily. If it can be connected, automation is built on top of it."),
+      ],
+      closing: "Describe your sales path to us.",
+    },
+  },
+  {
+    ...batch4,
+    slug: "ai-chatbot-for-website",
+    author: "Sina Razi|سینا راضی",
+    category: "ai",
+    minutes: 3,
+    keyword: "چت بات هوش مصنوعی برای سایت",
+    links: [
+      { href: "/services/ai-automation/chatbot", en: "Chatbot service", fa: "خدمت چت‌بات" },
+      { href: "/blog/what-is-an-ai-agent", en: "Agent or chatbot?", fa: "ایجنت یا چت‌بات؟" },
+    ],
+    fa: {
+      metaTitle: "چت بات هوش مصنوعی برای سایت",
+      metaDescription:
+        "چت بات هوش مصنوعی برای سایت چه می‌کند، چه داده‌ای می‌خواهد و کجا باید گفت‌وگو را به آدم بسپارد. راهنمای کوتاه پیش از ساخت.",
+      h1: "**چت بات هوش مصنوعی برای سایت**: هیچ پیامی بی‌جواب نماند",
+      answer:
+        "چت بات هوش مصنوعی برای سایت پرسش‌های تکراری را فوری جواب می‌دهد، شماره‌ی تماس می‌گیرد و موارد پیچیده را به همکار شما می‌سپارد.",
+      intro: "ساخت چت بات خوب بیشتر به محتوای درست بستگی دارد تا به مدل.",
+      sections: [
+        s("jobs", "چه کارهایی را به آن بدهیم؟",
+          list("ساعت کاری، قیمت‌گذاری و شرایط.", "گرفتن نام و راه تماس.", "راهنمایی به صفحه‌ی درست.", "ثبت درخواست در CRM."),
+        ),
+        s("ready", "پیش از ساخت",
+          steps("۳۰ پرسش پرتکرار مشتریان را جمع کنید.", "جواب درست هر کدام را بنویسید.", "مشخص کنید کجا آدم وارد شود."),
+        ),
+      ],
+      faq: [
+        q("اگر جواب را نداند چه می‌کند؟", "باید بگوید نمی‌داند و گفت‌وگو را با راه تماس به شما بسپارد."),
+        q("سایت را کند می‌کند؟", "اگر پس از بارگذاری صفحه اجرا شود، اثر کمی دارد."),
+      ],
+      closing: "پرسش‌های پرتکرارتان را بفرستید.",
+    },
+    en: {
+      metaTitle: "An AI chatbot for your website",
+      metaDescription:
+        "What an AI chatbot for a website does, what content it needs and when it should hand the conversation to a person. A short guide before building.",
+      h1: "**An AI chatbot for your website**: no message unanswered",
+      answer:
+        "A website chatbot answers repeat questions at once, collects contact details and passes hard cases to your team.",
+      intro: "A good chatbot depends more on accurate content than on the model.",
+      sections: [
+        s("jobs", "What should it handle?",
+          list("Hours, pricing rules and terms.", "Collecting a name and contact.", "Pointing to the right page.", "Logging requests in the CRM."),
+        ),
+        s("ready", "Before building",
+          steps("Collect your 30 most common questions.", "Write the right answer to each.", "Decide where a person steps in."),
+        ),
+      ],
+      faq: [
+        q("What if it does not know?", "It should say so and pass the visitor to you with a way to get in touch."),
+        q("Will it slow the site?", "Loaded after the page, the effect is small."),
+      ],
+      closing: "Send us your most common questions.",
+    },
+  },
+  {
+    ...batch4,
+    slug: "website-redesign-without-losing-seo",
+    author: "Amirhossein Bazdar|امیرحسین بازدار",
+    category: "web",
+    minutes: 3,
+    keyword: "بازطراحی سایت",
+    links: [
+      { href: "/services/website-design/redesign", en: "Redesign service", fa: "خدمت بازطراحی" },
+      { href: "/guides/migrate-wordpress-to-nextjs", en: "Leaving WordPress", fa: "انتقال از وردپرس" },
+    ],
+    fa: {
+      metaTitle: "بازطراحی سایت بدون افت رتبه‌ی گوگل",
+      metaDescription:
+        "بازطراحی سایت کی لازم است و چطور رتبه‌ی گوگل حفظ می‌شود: نشانه‌های قدیمی بودن سایت و کارهای پیش و پس از انتشار.",
+      h1: "**بازطراحی سایت**: کی لازم است و رتبه چطور حفظ می‌شود",
+      answer:
+        "بازطراحی سایت وقتی لازم است که روی موبایل بد کار کند، کند باشد یا مشتری نیاورد. برای حفظ رتبه، آدرس‌ها را نگه دارید یا ریدایرکت ۳۰۱ بگذارید.",
+      intro: "ظاهر تازه نباید بازدیدی را که دارید از بین ببرد.",
+      sections: [
+        s("signs", "نشانه‌ها",
+          list("خواندن روی موبایل سخت است.", "صفحه دیر باز می‌شود.", "تغییر یک متن به برنامه‌نویس نیاز دارد.", "بازدید هست ولی تماس نیست."),
+        ),
+        s("keep", "حفظ رتبه",
+          steps("فهرست همه‌ی آدرس‌ها و پربازدیدها را بگیرید.", "برای آدرس‌های عوض‌شده ریدایرکت ۳۰۱ بنویسید.", "عنوان‌ها و متن‌های مهم را حذف نکنید.", "نقشه‌ی سایت تازه را در Search Console ثبت کنید."),
+        ),
+      ],
+      faq: [
+        q("افت موقت رتبه طبیعی است؟", "نوسان کوتاه ممکن است. افت ماندگار معمولاً از ریدایرکت یا محتوای حذف‌شده است."),
+        q("همه‌ی صفحه‌ها را از نو بنویسیم؟", "نه. صفحه‌هایی که بازدید می‌آورند را با دقت نگه دارید."),
+      ],
+      closing: "آدرس سایتتان را بفرستید تا نگاهش کنیم.",
+    },
+    en: {
+      metaTitle: "Redesign a website without losing rank",
+      metaDescription:
+        "When a website redesign is due and how to keep your Google rankings: the signs of an outdated site and what to do before and after launch.",
+      h1: "**Website redesign**: when you need it and how to keep rank",
+      answer:
+        "Redesign when the site works badly on phones, loads slowly or brings no enquiries. To keep rank, keep addresses or set 301 redirects.",
+      intro: "A new look should not cost you the traffic you have.",
+      sections: [
+        s("signs", "Signs",
+          list("Hard to read on a phone.", "Slow to open.", "Changing text needs a developer.", "Visits but no enquiries."),
+        ),
+        s("keep", "Keeping rank",
+          steps("List every address and the popular pages.", "Write 301 redirects for changed ones.", "Keep important titles and text.", "Submit the new sitemap in Search Console."),
+        ),
+      ],
+      faq: [
+        q("Is a temporary dip normal?", "Short swings can happen. A lasting drop usually comes from missing redirects or content."),
+        q("Should every page be rewritten?", "No. Treat the pages that bring traffic with care."),
+      ],
+      closing: "Send us your address and we will look.",
+    },
+  },
+  {
+    ...batch4,
+    slug: "sales-follow-up-automation",
+    author: "Hafez Modirrousta|حافظ مدیرروستا",
+    category: "growth",
+    minutes: 3,
+    keyword: "اتوماسیون فروش",
+    links: [
+      { href: "/services/ai-automation/crm", en: "CRM automation", fa: "اتوماسیون CRM" },
+      { href: "/guides/lead-follow-up-automation-n8n", en: "Follow-up with n8n", fa: "پیگیری با n8n" },
+      { href: "/services/business-development", en: "Business development", fa: "توسعه‌ی کسب‌وکار" },
+    ],
+    fa: {
+      metaTitle: "اتوماسیون فروش با هوش مصنوعی",
+      metaDescription:
+        "اتوماسیون فروش و پیگیری مشتری: چه چیزی خودکار شود، چه چیزی دست فروشنده بماند و یک برنامه‌ی ساده تا هیچ لیدی سرد نشود.",
+      h1: "**اتوماسیون فروش**: پیگیری خودکار تا لید سرد نشود",
+      answer:
+        "اتوماسیون فروش یعنی ثبت لید، یادآوری و پیام پیگیری خودکار انجام شود و فروشنده وقتش را صرف گفت‌وگو کند.",
+      intro: "بیشتر لیدها با «نه» از دست نمی‌روند؛ با فراموشی از دست می‌روند.",
+      sections: [
+        s("plan", "یک برنامه‌ی ساده",
+          table("زمان‌بندی نمونه‌ی پیگیری", ["زمان", "کار"], [
+            ["همان لحظه", "ثبت در CRM و پیام دریافت"],
+            ["روز بعد", "یادآوری تماس به فروشنده"],
+            ["روز سوم", "ارسال نمونه‌کار مرتبط"],
+            ["هفته‌ی بعد", "پرسیدن تصمیم"],
+          ]),
+        ),
+        s("human", "دست آدم بماند",
+          list("قیمت و تخفیف.", "مذاکره و اعتراض.", "تصمیم درباره‌ی رها کردن لید."),
+        ),
+      ],
+      faq: [
+        q("پیام خودکار مشتری را آزار نمی‌دهد؟", "اگر کم، مرتبط و با امکان توقف باشد، نه."),
+        q("بدون CRM می‌شود؟", "برای شروع یک جدول مشترک کافی است، ولی زود تنگ می‌شود."),
+      ],
+      closing: "بگویید لیدها از کجا می‌آیند.",
+    },
+    en: {
+      metaTitle: "Sales automation that follows up",
+      metaDescription:
+        "Sales and follow-up automation: what to automate, what stays with the salesperson and a simple schedule so that no lead goes cold.",
+      h1: "**Sales automation**: follow up before leads go cold",
+      answer:
+        "Sales automation records leads, sends reminders and follow-ups, so salespeople spend their time talking.",
+      intro: "Most leads are not lost to a no; they are lost to forgetting.",
+      sections: [
+        s("plan", "A simple schedule",
+          table("Sample follow-up timing", ["When", "Action"], [
+            ["At once", "Save to CRM and confirm"],
+            ["Next day", "Remind the salesperson to call"],
+            ["Day three", "Send a relevant example"],
+            ["Next week", "Ask for a decision"],
+          ]),
+        ),
+        s("human", "Leave to people",
+          list("Price and discounts.", "Negotiation and objections.", "Deciding to drop a lead."),
+        ),
+      ],
+      faq: [
+        q("Will automatic messages annoy people?", "Not if they are few, relevant and easy to stop."),
+        q("Can we start without a CRM?", "A shared sheet works at first, but you outgrow it quickly."),
+      ],
+      closing: "Tell us where your leads come from.",
+    },
+  },
+  {
+    ...batch4,
+    slug: "website-conversion-rate",
+    author: "Darya Banihashemi|دریا بنی‌هاشمی",
+    category: "growth",
+    minutes: 3,
+    keyword: "نرخ تبدیل سایت",
+    links: [
+      { href: "/offers", en: "Free growth audit", fa: "بررسی رایگان رشد" },
+      { href: "/services/website-design/landing-page", en: "Landing pages", fa: "طراحی لندینگ پیج" },
+      { href: "/blog/mobile-site-speed", en: "Mobile speed", fa: "سرعت موبایل" },
+    ],
+    fa: {
+      metaTitle: "نرخ تبدیل سایت: ۱۰ دلیل پایین بودن",
+      metaDescription:
+        "نرخ تبدیل سایت چیست و چرا بازدیدکننده مشتری نمی‌شود: ۱۰ دلیل رایج و راه اندازه‌گیری آن پیش از هر تغییر.",
+      h1: "**نرخ تبدیل سایت**: ۱۰ دلیل که بازدیدکننده مشتری نمی‌شود",
+      answer:
+        "نرخ تبدیل سایت درصد بازدیدکنندگانی است که کار دلخواه شما را انجام می‌دهند، مثلاً تماس یا خرید. پیش از تغییر، آن را اندازه بگیرید.",
+      intro: "بازدید بیشتر وقتی صفحه مشتری نمی‌سازد، فقط هزینه است.",
+      sections: [
+        s("reasons", "۱۰ دلیل رایج",
+          steps(
+            "معلوم نیست چه می‌فروشید.",
+            "دکمه‌ی اقدام دیده نمی‌شود.",
+            "صفحه کند است.",
+            "روی موبایل به‌هم می‌ریزد.",
+            "فرم طولانی است.",
+            "نشانی از کار واقعی نیست.",
+            "قیمت یا روند پنهان است.",
+            "چند پیشنهاد هم‌زمان رقابت می‌کنند.",
+            "راه تماس محدود است.",
+            "کسی زود جواب نمی‌دهد.",
+          ),
+        ),
+        s("measure", "اندازه‌گیری",
+          p("رویداد ارسال فرم و کلیک تماس را در ابزار آمار ثبت کنید و هر بار فقط یک چیز را تغییر دهید."),
+        ),
+      ],
+      faq: [
+        q("نرخ تبدیل خوب چقدر است؟", "به صنعت و منبع بازدید بستگی دارد. با گذشته‌ی خودتان مقایسه کنید."),
+        q("اول کدام را درست کنیم؟", "پیام صفحه و دکمه‌ی اصلی؛ ارزان‌ترین تغییرند."),
+      ],
+      closing: "یک بررسی رایگان رزرو کنید.",
+    },
+    en: {
+      metaTitle: "Website conversion rate: 10 leaks",
+      metaDescription:
+        "What a website conversion rate is and why visitors do not become customers: ten common causes and how to measure before changing anything.",
+      h1: "**Website conversion rate**: 10 reasons visitors do not buy",
+      answer:
+        "Conversion rate is the share of visitors who do what you want, such as enquiring or buying. Measure it before changing anything.",
+      intro: "More traffic to a page that does not convert is only cost.",
+      sections: [
+        s("reasons", "Ten common causes",
+          steps(
+            "The offer is unclear.",
+            "The main button is hard to see.",
+            "The page is slow.",
+            "It breaks on phones.",
+            "The form is long.",
+            "No proof of real work.",
+            "Price or process is hidden.",
+            "Several offers compete.",
+            "Few ways to get in touch.",
+            "Replies are late.",
+          ),
+        ),
+        s("measure", "Measuring",
+          p("Track form sends and contact clicks in your analytics, and change one thing at a time."),
+        ),
+      ],
+      faq: [
+        q("What is a good conversion rate?", "It depends on the industry and traffic source. Compare with your own past."),
+        q("What should we fix first?", "The page message and main button; they are the cheapest changes."),
+      ],
+      closing: "Book a free audit.",
+    },
+  },
+  {
+    ...batch4,
+    slug: "n8n-vs-zapier-vs-make",
+    author: "Sina Razi|سینا راضی",
+    category: "ai",
+    minutes: 4,
+    keyword: "n8n یا zapier",
+    links: [
+      { href: "/blog/what-is-n8n", en: "What is n8n?", fa: "n8n چیست؟" },
+      { href: "/services/ai-automation/n8n", en: "n8n service", fa: "خدمت n8n" },
+    ],
+    fa: {
+      metaTitle: "n8n یا Zapier یا Make؟ مقایسه",
+      metaDescription:
+        "n8n یا Zapier یا Make؟ مقایسه‌ی کوتاه نصب، هزینه، سختی یادگیری و دسترسی از ایران برای انتخاب ابزار اتوماسیون.",
+      h1: "**n8n یا Zapier** یا Make؟ کدام مناسب شماست",
+      answer:
+        "n8n یا Zapier؟ برای کنترل داده و مسیرهای پیچیده n8n؛ برای چند اتصال ساده و بدون نگهداری Zapier؛ Make جایی میان این دو است.",
+      intro: "ابزار را از روی کار انتخاب کنید، نه از روی شهرت.",
+      sections: [
+        s("choose", "انتخاب سریع",
+          table("کدام ابزار برای چه وضعیتی", ["وضعیت شما", "پیشنهاد"], [
+            ["کسی برای نگهداری سرور ندارید", "Zapier یا Make"],
+            ["حجم اجرا زیاد است", "n8n روی سرور خودتان"],
+            ["داده نباید بیرون برود", "n8n روی سرور خودتان"],
+            ["سناریوی تصویری با منطق متوسط", "Make"],
+          ]),
+        ),
+        s("iran", "نکته‌ی دسترسی",
+          p("سرویس‌های ابری ممکن است حساب یا پرداخت از ایران را نپذیرند. پیش از ساخت، شرایط استفاده را بررسی کنید."),
+        ),
+      ],
+      faq: [
+        q("می‌شود بعداً ابزار را عوض کرد؟", "می‌شود، ولی مسیرها باید دوباره ساخته شوند. منطق کار را مستند کنید."),
+        q("جایگزین رایگان Zapier چیست؟", "n8n روی سرور خودتان رایج‌ترین گزینه است."),
+      ],
+      closing: "مسیرتان را بگویید تا ابزار پیشنهاد دهیم.",
+    },
+    en: {
+      metaTitle: "n8n vs Zapier vs Make",
+      metaDescription:
+        "n8n vs Zapier vs Make: a short comparison of hosting, cost, learning effort and data control to help you pick an automation tool.",
+      h1: "**n8n vs Zapier** vs Make: which one suits you?",
+      answer:
+        "Pick n8n for data control and complex paths, Zapier for a few simple links with no upkeep, and Make for something in between.",
+      intro: "Choose the tool by the job, not by fame.",
+      sections: [
+        s("choose", "Quick choice",
+          table("Which tool for which situation", ["Your situation", "Suggestion"], [
+            ["Nobody to run a server", "Zapier or Make"],
+            ["Many runs", "Self-hosted n8n"],
+            ["Data must stay in-house", "Self-hosted n8n"],
+            ["Visual scenarios, moderate logic", "Make"],
+          ]),
+        ),
+        s("iran", "Check access",
+          p("Cloud services may refuse accounts or payments from some countries. Check the terms before building."),
+        ),
+      ],
+      faq: [
+        q("Can we switch tools later?", "Yes, but flows are rebuilt. Document the logic."),
+        q("What is a free Zapier alternative?", "Self-hosted n8n is the common choice."),
+      ],
+      closing: "Describe your flow and we will suggest a tool.",
+    },
+  },
+);

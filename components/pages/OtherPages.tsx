@@ -62,7 +62,7 @@ export function PartnerPage({ locale }: { locale: Locale }) {
       </section>
       {(pageMore["/partner"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/partner"][locale]} locale={locale} />
+          <Answers answers={pageMore["/partner"][locale]} locale={locale} collapsed />
         </div>
       )}
       {/* The home page asks the general questions; the partner page keeps the one about life after launch. One FAQPage covers both lists. */}
@@ -104,7 +104,7 @@ export function IndustriesPage({ locale }: { locale: Locale }) {
       <Industries d={d} full />
       {(pageMore["/industries"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/industries"][locale]} locale={locale} />
+          <Answers answers={pageMore["/industries"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/industries"][locale])} />
         </div>
       )}
@@ -181,7 +181,7 @@ export function IndustryPage({ locale, id }: { locale: Locale; id: string }) {
 
       {(industryMore[id]?.[locale] ?? []).length > 0 && (
         <div className="pt-16">
-          <Answers answers={industryMore[id][locale]} locale={locale} />
+          <Answers answers={industryMore[id][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(industryMore[id][locale])} />
         </div>
       )}
@@ -249,7 +249,7 @@ export function WorkPage({ locale }: { locale: Locale }) {
       </section>
       {(pageMore["/work"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/work"][locale]} locale={locale} />
+          <Answers answers={pageMore["/work"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/work"][locale])} />
         </div>
       )}
@@ -375,7 +375,7 @@ export function CaseStudyPage({ locale, slug }: { locale: Locale; slug: string }
       </section>
       {(projectMore[project.slug]?.[locale] ?? []).length > 0 && (
         <section className="section pt-0">
-          <Answers answers={projectMore[project.slug][locale]} locale={locale} />
+          <Answers answers={projectMore[project.slug][locale]} locale={locale} collapsed />
         </section>
       )}
       {project.gallery && project.gallery.length > 0 && (
@@ -480,7 +480,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       <Why d={d} withCompare={false} />
       {(pageMore["/about"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/about"][locale]} locale={locale} />
+          <Answers answers={pageMore["/about"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/about"][locale])} />
         </div>
       )}
@@ -508,7 +508,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
       </section>
       {(pageMore["/contact"]?.[locale] ?? []).length > 0 && (
         <div className="pt-8">
-          <Answers answers={pageMore["/contact"][locale]} locale={locale} />
+          <Answers answers={pageMore["/contact"][locale]} locale={locale} collapsed />
           <FaqLd items={faqOf(pageMore["/contact"][locale])} />
         </div>
       )}

@@ -1,4 +1,5 @@
 import { facts, fmt } from "../facts";
+import { trim } from "./trim";
 import type { Answer } from "../spokes";
 import type { Locale } from "../types";
 import { projects } from "../work";
@@ -20,7 +21,7 @@ const nEn = (v: number) => fmt.n(v, "en");
 const nFa = (v: number) => fmt.n(v, "fa");
 const shipped = projects.filter((p) => p.status === "published" && !p.inDevelopment).length;
 
-export const more: More = {
+const all: More = {
   // ======================================================================================= website design (D1)
   web: {
     fa: [
@@ -723,3 +724,5 @@ export const more: More = {
     ],
   },
 };
+
+export const more: More = trim(all, 4);

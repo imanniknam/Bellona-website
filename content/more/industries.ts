@@ -3,6 +3,7 @@ import type { Answer } from "../spokes";
 import type { Locale } from "../types";
 import { projectsForIndustry } from "../work";
 import { industryExtra, mergeMore } from "./hubs-extra";
+import { trim } from "./trim";
 
 /**
  * Industry pages (SEO-GUIDELINE D13): the industry's problem, what we build, the work for that industry with a
@@ -195,4 +196,4 @@ const base: More = {
   },
 };
 
-export const more: More = mergeMore(base, industryExtra, true);
+export const more: More = trim(mergeMore(base, industryExtra, true), 3);
