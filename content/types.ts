@@ -341,6 +341,13 @@ export interface Dict {
     bookAlt: string;
     emailAlt: string;
     form: {
+      phone: string;
+      phonePh: string;
+      telegram: string;
+      telegramPh: string;
+      reachHint: string;
+      /** Label of the tracking code shown after sending and in the confirmation email. */
+      refLabel: string;
       label: string;
       needLegend: string;
       needs: { id: PillarId | "unsure" | "system"; label: string }[];
@@ -360,7 +367,7 @@ export interface Dict {
       /** Saved on our server because every delivery route was down; the reply may be slower. */
       stored: string;
       error: string;
-      errors: { name: string; email: string; needs: string; message: string };
+      errors: { name: string; email: string; phone: string; telegram: string; reach: string; needs: string; message: string };
       privacy: string;
       privacyLink: string;
       honeypot: string;

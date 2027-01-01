@@ -2,12 +2,14 @@
 
 import { appendFile, mkdir } from "node:fs/promises";
 import path from "node:path";
+import { randomInt } from "node:crypto";
 import { after } from "next/server";
 import nodemailer from "nodemailer";
 import { getDict } from "@/lib/i18n";
 import { type Lead, type LeadField, type LeadState, leadSchema } from "@/lib/lead";
 
 const MIN_FILL_MS = 2500;
+const REF_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 /** Per external call. Kept short: during an international cut-off requests tend to hang, not fail fast. */
 const TIMEOUT_MS = 6000;
 
@@ -32,6 +34,8 @@ export async function submitLead(prev: LeadState, form: FormData): Promise<LeadS
   const values = {
     name: str("name"),
     email: str("email"),
+    phone: str("phone"),
+    telegram: str("telegram"),
     company: str("company"),
     message: str("message"),
     needs: form.getAll("needs").filter((v): v is string => typeof v === "string"),
@@ -52,28 +56,36 @@ export async function submitLead(prev: LeadState, form: FormData): Promise<LeadS
     page: str("page"),
   });
 
-  if (!parsed.success) {
-    const errors: Partial<Record<LeadField, true>> = {};
-    for (const issue of parsed.error.issues) {
+  const reachable = values.phone.trim() !== "" || values.telegram.trim() !== "";
+  if (!parsed.success || !reachable) {
+    const errors: Partial<Record<LeadField | "reach", true>> = reachable ? {} : { reach: true };
+    for (const issue of parsed.error?.issues ?? []) {
       const key = issue.path[0];
-      if (key === "name" || key === "email" || key === "needs" || key === "message") errors[key] = true;
+      if (key === "name" || key === "email" || key === "phone" || key === "telegram" || key === "needs" || key === "message") errors[key] = true;
     }
     return { status: "invalid", attempt, errors, values };
   }
 
+  // Short code to match a reply or a call with the submission.
+  // Letters only: the Persian font draws Latin digits as Persian ones, so a code with digits would look different on screen and in the email.
+  const ref = Array.from({ length: 5 }, () => REF_LETTERS[randomInt(REF_LETTERS.length)]).join("");
+  const lead = { ...parsed.data, ref: `BL-${ref}` };
+
   try {
-    await deliver(parsed.data);
+    await deliver(lead);
     // Runs after the response, so the visitor never waits on (or sees a failure of) the confirmation.
-    after(() => sendConfirmation(parsed.data).catch((e) => console.error("[lead] confirmation failed", e)));
-    return { status: "success", attempt };
+    after(() => sendConfirmation(lead).catch((e) => console.error("[lead] confirmation failed", e)));
+    return { status: "success", attempt, ref: lead.ref };
   } catch (err) {
     console.error("[lead] delivery failed", err);
-    if (await storeLocally(parsed.data, (err as Error).message)) return { status: "stored", attempt };
+    if (await storeLocally(lead, (err as Error).message)) return { status: "stored", attempt, ref: lead.ref };
     return { status: "error", attempt, values };
   }
 }
 
-async function deliver(lead: Lead) {
+type RefLead = Lead & { ref: string };
+
+async function deliver(lead: RefLead) {
   const payload = { ...lead, source: "bellonaagency.com", receivedAt: new Date().toISOString() };
   const problems: string[] = [];
 
@@ -96,11 +108,14 @@ async function deliver(lead: Lead) {
     }
   }
 
-  const subject = `New lead: ${lead.name}${lead.company ? ` (${lead.company})` : ""} · ${lead.needs.join(", ")}`;
+  const subject = `New lead ${lead.ref}: ${lead.name}${lead.company ? ` (${lead.company})` : ""} · ${lead.phone || lead.telegram} · ${lead.needs.join(", ")}`;
   const text = () =>
     [
+      `Ref: ${lead.ref}`,
       `Name: ${lead.name}`,
       `Email: ${lead.email}`,
+      `Phone: ${lead.phone || "-"}`,
+      `Telegram: ${lead.telegram ? `${lead.telegram}  https://t.me/${lead.telegram.slice(1)}` : "-"}`,
       `Company: ${lead.company || "-"}`,
       `Needs: ${lead.needs.join(", ")}`,
       `Offer: ${lead.offer || "-"}`,
@@ -186,7 +201,7 @@ const escapeHtml = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 /** "We got your request" email to the visitor, in their language. Replies go to the team inbox. */
-async function sendConfirmation(lead: Lead) {
+async function sendConfirmation(lead: RefLead) {
   const gmail = gmailTransport();
   if (!gmail) return;
   const form = getDict(lead.locale).contact.form;
@@ -201,6 +216,7 @@ async function sendConfirmation(lead: Lead) {
     copy.body,
     "",
     `${copy.summary}:`,
+    `${form.refLabel}: ${lead.ref}`,
     `${copy.needs}: ${needsText}`,
     ...(lead.message ? [`${copy.message}: ${lead.message}`] : []),
     "",
@@ -214,7 +230,7 @@ async function sendConfirmation(lead: Lead) {
   const html = `<div dir="${rtl ? "rtl" : "ltr"}" style="font-family:Tahoma,Arial,sans-serif;font-size:15px;line-height:1.8;text-align:${rtl ? "right" : "left"}">
 ${p(escapeHtml(greeting))}
 ${p(escapeHtml(copy.body))}
-${p(`<strong>${escapeHtml(copy.summary)}</strong><br>${escapeHtml(copy.needs)}: ${escapeHtml(needsText)}${
+${p(`<strong>${escapeHtml(copy.summary)}</strong><br>${escapeHtml(form.refLabel)}: <bdi>${lead.ref}</bdi><br>${escapeHtml(copy.needs)}: ${escapeHtml(needsText)}${
     lead.message ? `<br>${escapeHtml(copy.message)}: ${escapeHtml(lead.message).replace(/\n/g, "<br>")}` : ""
   }`)}
 ${p(escapeHtml(copy.reply))}
@@ -236,7 +252,7 @@ ${p(`${escapeHtml(copy.signoff)}<br><a href="https://bellonaagency.com">bellonaa
  * Only counts as success if the write succeeds. The directory must be on persistent disk
  * (not an ephemeral container filesystem), or saved leads are lost on the next deploy.
  */
-async function storeLocally(lead: Lead, reason: string): Promise<boolean> {
+async function storeLocally(lead: RefLead, reason: string): Promise<boolean> {
   const dir = process.env.LEAD_STORE_DIR?.trim();
   if (!dir) return false;
   try {

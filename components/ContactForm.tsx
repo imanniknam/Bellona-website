@@ -83,6 +83,11 @@ export function ContactForm({
         <p ref={statusRef} tabIndex={-1} role="status" className="text-2xl font-bold outline-none">
           {state.status === "stored" ? copy.stored : copy.success}
         </p>
+        {state.ref && (
+          <p className="text-muted-dark">
+            {copy.refLabel}: <bdi className="font-mono font-bold text-paper">{state.ref}</bdi>
+          </p>
+        )}
       </div>
     );
   }
@@ -192,6 +197,54 @@ export function ContactForm({
           )}
         </label>
       </div>
+      <div className="flex flex-col gap-2">
+        <div className="grid gap-4 sm:grid-cols-2">
+        <label className="flex flex-col gap-2 text-sm text-muted-dark">
+          {copy.phone}
+          <input
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            inputMode="tel"
+            dir="ltr"
+            maxLength={40}
+            placeholder={copy.phonePh}
+            defaultValue={v.phone}
+            aria-invalid={err.phone || err.reach ? true : undefined}
+            aria-describedby={err.phone ? "err-phone" : "reach-hint"}
+            className={`${inputCls} rtl:text-end`}
+          />
+          {err.phone && (
+            <span id="err-phone" className="font-semibold text-orange-on-dark">
+              {copy.errors.phone}
+            </span>
+          )}
+        </label>
+        <label className="flex flex-col gap-2 text-sm text-muted-dark">
+          {copy.telegram}
+          <input
+            name="telegram"
+            type="text"
+            autoComplete="off"
+            dir="ltr"
+            maxLength={80}
+            placeholder={copy.telegramPh}
+            defaultValue={v.telegram}
+            aria-invalid={err.telegram || err.reach ? true : undefined}
+            aria-describedby={err.telegram ? "err-telegram" : "reach-hint"}
+            className={`${inputCls} rtl:text-end`}
+          />
+          {err.telegram && (
+            <span id="err-telegram" className="font-semibold text-orange-on-dark">
+              {copy.errors.telegram}
+            </span>
+          )}
+        </label>
+        </div>
+        <p id="reach-hint" className={`text-sm ${err.reach ? "font-semibold text-orange-on-dark" : "text-muted-dark"}`}>
+          {err.reach ? copy.errors.reach : copy.reachHint}
+        </p>
+      </div>
       <label className="flex flex-col gap-2 text-sm text-muted-dark">
         {copy.company}
         <input name="company" type="text" autoComplete="organization" placeholder={copy.companyPh} defaultValue={v.company} className={inputCls} />
@@ -217,7 +270,7 @@ export function ContactForm({
       )}
       {state.status === "invalid" && (
         <p ref={statusRef} tabIndex={-1} role="alert" className="sr-only">
-          {[err.needs && copy.errors.needs, err.name && copy.errors.name, err.email && copy.errors.email, err.message && copy.errors.message]
+          {[err.needs && copy.errors.needs, err.name && copy.errors.name, err.email && copy.errors.email, err.phone && copy.errors.phone, err.telegram && copy.errors.telegram, err.reach && copy.errors.reach, err.message && copy.errors.message]
             .filter(Boolean)
             .join(" ")}
         </p>

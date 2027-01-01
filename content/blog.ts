@@ -312,6 +312,7 @@ export const blogHub = {
     toc: "In this article",
     faq: "Frequently asked questions",
     related: "Keep reading",
+    more: "More articles",
     all: "All articles",
   },
   fa: {
@@ -329,6 +330,7 @@ export const blogHub = {
     toc: "در این مطلب",
     faq: "پرسش‌های متداول",
     related: "ادامه‌ی مطالعه",
+    more: "مطلب‌های دیگر",
     all: "همه‌ی مطلب‌ها",
   },
 } as const;

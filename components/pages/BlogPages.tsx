@@ -185,6 +185,12 @@ export function BlogPostPage({ locale, slug }: { locale: Locale; slug: string })
   const c = p[locale];
   const author = authorOf(p, locale);
   const url = `${siteUrl}${localePath(locale, postPath(p))}`;
+  // Same category first, starting after this post, so every article gets internal links and not only the newest.
+  const all = publishedPosts();
+  const at = all.findIndex((x) => x.slug === p.slug);
+  const more = [...all.slice(at + 1), ...all.slice(0, at)]
+    .sort((a, b) => Number(b.category === p.category) - Number(a.category === p.category))
+    .slice(0, 3);
   return (
     <>
       <Breadcrumbs
@@ -245,6 +251,20 @@ export function BlogPostPage({ locale, slug }: { locale: Locale; slug: string })
             </ul>
           </section>
           <p className="t-lead text-ink">{c.closing}</p>
+          <section data-shared="" aria-labelledby="more-h" className="flex flex-col gap-4 border-t border-line pt-10">
+            <h2 id="more-h" className="t-h3">
+              {h.more}
+            </h2>
+            <ul className="flex flex-col gap-2">
+              {more.map((x) => (
+                <li key={x.slug}>
+                  <LLink locale={locale} href={postPath(x)} className="underline decoration-line underline-offset-4 hover:text-orange-text hover:decoration-orange">
+                    {x[locale].metaTitle}
+                  </LLink>
+                </li>
+              ))}
+            </ul>
+          </section>
         </div>
         <aside className="hidden lg:block">
           <nav aria-label={h.toc} className="sticky top-28 flex flex-col gap-3 rounded-2xl bg-surface p-6">
